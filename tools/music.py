@@ -1,5 +1,5 @@
-import numpy as np, wave
-SR=44100; BPM=88; beat=60/BPM; DUR=34.0
+import numpy as np, wave, sys
+SR=44100; BPM=88; beat=60/BPM; DUR=float(sys.argv[1]) if len(sys.argv)>1 else 34.0
 N=int(SR*DUR); L=np.zeros(N); R=np.zeros(N)
 t_all=np.arange(N)/SR
 def note(f): return 440*2**((f-69)/12)
