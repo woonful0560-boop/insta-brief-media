@@ -5,6 +5,8 @@ t_all=np.arange(N)/SR
 def note(f): return 440*2**((f-69)/12)
 def env(n,a,r):
     e=np.ones(n); A=int(a*SR); Rr=int(r*SR)
+    if A+Rr>n: A=n//2; Rr=n-A  # short tail bar at the end of the track
+    if A<1 or Rr<1: return np.zeros(n)
     e[:A]=np.linspace(0,1,A); e[-Rr:]*=np.linspace(1,0,Rr); return e
 def lp(x,alpha):
     y=np.zeros_like(x); s=0.0
