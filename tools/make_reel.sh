@@ -1,12 +1,12 @@
 #!/bin/bash
-# usage: tools/make_reel.sh <dir with slide01..NN.png (any count, 8-20)> "<date label, e.g. Dec 3, 2026>" <output reel.mp4>
+# usage: tools/make_reel.sh <dir with slide01..NN.png (any count, 8-20)> "<date label, e.g. Dec 3, 2026>" <output reel.mp4> ["HEADER TEXT" (default DAILY MARKET BRIEF)] ["sub suffix" (default US close)]
 # Builds a 1080x1920 30fps reel from the 10 slides and adds the original background music from tools/music.py
 set -e
-SRC=$(realpath "$1"); LABEL=$2; OUT=$(realpath -m "$3"); TOOLS=$(dirname "$(realpath "$0")"); W=$(mktemp -d)
-python3 - "$SRC" "$LABEL" "$W" <<'PY'
+SRC=$(realpath "$1"); LABEL=$2; OUT=$(realpath -m "$3"); HEADER=${4:-DAILY MARKET BRIEF}; SUFFIX=${5:-US close}; TOOLS=$(dirname "$(realpath "$0")"); W=$(mktemp -d)
+python3 - "$SRC" "$LABEL" "$W" "$HEADER" "$SUFFIX" <<'PY'
 import sys
 from PIL import Image, ImageDraw, ImageFont
-src, label, w = sys.argv[1:]
+src, label, w, header, suffix = sys.argv[1:]
 fb = ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf', 58)
 fs = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-SemiBold.otf', 34)
 import glob, os
@@ -14,8 +14,8 @@ files = sorted(glob.glob(f'{src}/slide[0-9][0-9].png'))
 for i, fpath in enumerate(files, 1):
     c = Image.new('RGB', (1080, 1920), (10, 14, 23)); d = ImageDraw.Draw(c)
     c.paste(Image.open(fpath), (0, 285))
-    d.text((540, 150), "DAILY MARKET BRIEF", font=fb, fill=(34, 227, 154), anchor='mm')
-    d.text((540, 215), f"{label} · US close", font=fs, fill=(138, 147, 166), anchor='mm')
+    d.text((540, 150), header, font=fb, fill=(34, 227, 154), anchor='mm')
+    d.text((540, 215), f"{label} · {suffix}", font=fs, fill=(138, 147, 166), anchor='mm')
     d.text((540, 1745), "Follow @1nvestingforever for daily briefs", font=fs, fill=(242, 244, 248), anchor='mm')
     d.text((540, 1800), "Not financial advice", font=fs, fill=(107, 116, 135), anchor='mm')
     c.save(f'{w}/f{i:02d}.png')
