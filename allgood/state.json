@@ -41,7 +41,9 @@
           ],
           "note": "human version; old animal version discarded (never posted)",
           "buffer_twitter_post_id": "6b13a6bf553e4aa09cf0fdc6",
-          "instagram_url": "https://www.instagram.com/p/Dgjj24JjvRa/"
+          "instagram_url": "https://www.instagram.com/p/Dgjj24JjvRa/",
+          "buffer_reel_post_id": "6b13ae03791eaf0af25a04e0",
+          "instagram_reel_url": "https://www.instagram.com/reel/DgjoNoyh9Hn/"
         }
       },
       "mom_reference": "resource:d0VQoPPT43PQHKtI1itr (ep1 last panel, Mom face) — character sheet also contains MOM"
@@ -57,5 +59,6 @@
   },
   "series_title_tag": "CHEATING STORY",
   "new_series_requires_owner": true,
-  "buffer_twitter_channel_id": "6b118b7d8541f09ecb316ab7"
+  "buffer_twitter_channel_id": "6b118b7d8541f09ecb316ab7",
+  "reels": "Every episode is also posted as a reel (Reels tab only, shouldShareToFeed false) via tools/make_toon_reel.py"
 }
