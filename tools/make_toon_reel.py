@@ -1,15 +1,16 @@
 """ALLGOOD (Toonman) comic reel builder.
-usage: python3 tools/make_toon_reel.py <episode dir> "<HEADER>" "<subtitle>" "<footer>" <out reel.mp4>
+usage: python3 tools/make_toon_reel.py <episode dir> "<HEADER>" "<subtitle>" "<footer>" <out reel.mp4> [music mood: drama|romance|comedy|family|mystery]
 <episode dir> must hold the cloud-browser captures tNN_a.png (top half) and tNN_b.png (bottom half), NN = 01..11.
 Each capture is the region [100,151,1200,842] (1100x691) of a 1300x992 viewport showing
 images.weserv.nl/?url=<openart png without https://>&w=1080&cx=0&cy=0&cw=1080&ch=671&output=png   (top)
 images.weserv.nl/?url=<openart png without https://>&w=1080&cx=0&cy=671&cw=1080&ch=670&output=png (bottom)
 taken with browser_take_screenshot(region=..., scale=1). The panel sits at offset (10,10) inside each capture.
-Writes panelNN.png (1080x1341) into the episode dir, then a 1080x1920 30fps reel with original music (tools/music.py)."""
+Writes panelNN.png (1080x1341) into the episode dir, then a 1080x1920 30fps reel with original genre music (tools/toon_music.py <mood>)."""
 import sys, os, glob, subprocess, tempfile, shutil
 from PIL import Image, ImageDraw, ImageFont
 
 src, header, sub, footer, out = sys.argv[1:6]
+mood = sys.argv[6] if len(sys.argv) > 6 else 'drama'
 src = os.path.abspath(src); out = os.path.abspath(out)
 tools = os.path.dirname(os.path.abspath(__file__))
 BG = (14, 14, 14)
@@ -58,7 +59,7 @@ for i in range(1, n + 1):
 lst.close()
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'list.txt', '-c', 'copy', 'v.mp4'], check=True)
 dur = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', 'v.mp4'], capture_output=True, text=True).stdout.strip()
-subprocess.run(['python3', f'{tools}/music.py', dur], check=True)
+subprocess.run(['python3', f'{tools}/toon_music.py', mood, dur, 'bgm.wav'], check=True)
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', 'v.mp4', '-i', 'bgm.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k',
                 '-af', 'loudnorm=I=-18:TP=-2', '-shortest', out], check=True)
 shutil.rmtree(W)
