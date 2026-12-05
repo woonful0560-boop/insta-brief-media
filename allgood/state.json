@@ -47,7 +47,7 @@
         }
       },
       "mom_reference": "resource:d0VQoPPT43PQHKtI1itr (ep1 last panel, Mom face) — character sheet also contains MOM",
-      "bgm_mood": "drama"
+      "bgm_mood": "gta"
     }
   ],
   "used_story_premises": [
@@ -61,5 +61,5 @@
   "series_title_tag": "CHEATING STORY",
   "new_series_requires_owner": true,
   "buffer_twitter_channel_id": "6b118b7d8541f09ecb316ab7",
-  "reels": "Every episode is also posted as a reel (Reels tab only, shouldShareToFeed false) via tools/make_toon_reel.py. Music: tools/toon_music.py, one mood per series (series[].bgm_mood), same track for all 3 episodes. Moods: drama (cheating/betrayal/suspense), romance (love story), comedy, family (heartwarming/tearjerker), mystery (horror/creepy)."
+  "reels": "Every episode is also posted as a reel (Reels tab only, shouldShareToFeed false) via tools/make_toon_reel.py. Music: tools/toon_music.py, one mood per series (series[].bgm_mood), same track for all 3 episodes. Moods: drama (cheating/betrayal/suspense), romance (love story), comedy, family (heartwarming/tearjerker), mystery (horror/creepy), gta (open-world crime-game synthwave/G-funk; owner picked it for series 1 because GTA is trending)."
 }

@@ -6,6 +6,7 @@ moods:
   comedy   - silly / chaotic: bouncy staccato plucks, walking bass, light swing percussion
   family   - heartwarming / tearjerker: warm piano + strings, slow, hopeful
   mystery  - horror / creepy / thriller: dark drone, music-box melody, heartbeat
+  gta      - open-world crime-game vibe (trend, original): 80s Vice-City synthwave + G-funk swing groove, heist energy
 The music is fully deterministic per mood (fixed seed), so every episode of a series gets the same track.
 Generated from scratch with numpy (no samples, no copyrighted material)."""
 import sys, wave
@@ -17,7 +18,7 @@ DUR = float(sys.argv[2]) if len(sys.argv) > 2 else 34.0
 OUT = sys.argv[3] if len(sys.argv) > 3 else 'bgm.wav'
 N = int(SR * DUR)
 L = np.zeros(N); R = np.zeros(N)
-rng = np.random.default_rng({'drama': 7, 'romance': 21, 'comedy': 33, 'family': 45, 'mystery': 58}.get(mood, 1))
+rng = np.random.default_rng({'drama': 7, 'romance': 21, 'comedy': 33, 'family': 45, 'mystery': 58, 'gta': 69}.get(mood, 1))
 
 def hz(m): return 440.0 * 2 ** ((m - 69) / 12)
 
@@ -166,6 +167,43 @@ elif mood == 'family':
         if sec >= 1:
             for k, m in enumerate(mel[bar % 4]):
                 add(piano(m + 12, b * 1.5, 0.5), t + k * b, 0.18, 0.25)
+        t += 4 * b; bar += 1
+elif mood == 'gta':
+    # open-world crime-game vibe (original): Vice-City style 80s synthwave + West-coast G-funk swing, heist tension
+    bpm = 96; b = 60 / bpm; sw = b / 2 * 0.16          # swing offset for off-beat 8ths
+    prog = [[62, 65, 69, 72], [58, 62, 65, 69], [60, 64, 67, 70], [57, 61, 64, 67]]  # Dm7 Bbmaj7 C7 A7
+    roots = [38, 34, 36, 33]
+    lead = [[74, 77, 76, 74, 72, 69], [70, 72, 74, 77, 74, 72], [72, 76, 79, 76, 74, 72], [73, 76, 79, 81, 79, 76]]
+
+    def saw_lead(m, dur, glide_from=None):
+        n = int(dur * SR); t = np.arange(n) / SR
+        f = np.full(n, hz(m))
+        if glide_from is not None:
+            g = min(n, int(0.06 * SR)); f[:g] = np.linspace(hz(glide_from), hz(m), g)
+        ph = 2 * np.pi * np.cumsum(f * (1 + 0.004 * np.sin(2 * np.pi * 5.5 * t))) / SR   # vibrato
+        s = np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.15 * np.sin(3 * ph)
+        return lowpass(s, 3500) * adsr(n, 0.02, 0.12)
+
+    def gated_snare(g=1.0):
+        n = int(0.32 * SR); t = np.arange(n) / SR
+        x = lowpass(rng.uniform(-1, 1, n), 6000) * (t < 0.22) * np.exp(-t * 4) + 0.4 * np.sin(2 * np.pi * 180 * t) * np.exp(-t * 20)
+        return x * g
+
+    t = 0.0; bar = 0
+    while t < DUR:
+        c = prog[bar % 4]; r = roots[bar % 4]; sec = bar // 4
+        add(pad(c, 4 * b, 1600), t, 0.15)                                   # warm synth chords
+        for k in range(8):                                                   # pulsing 8th synth bass (synthwave)
+            add(bass(r + (12 if k in (3, 7) else 0), b / 2 * 0.85, sub=False), t + k * b / 2 + (sw if k % 2 else 0), 0.3)
+        for k in range(4):                                                   # boom-bap / G-funk groove
+            add(kick(0.7), t + k * b if k in (0, 2) else t + k * b + b / 2 if k == 3 else -1, 1.0)
+            add(hat(0.08), t + k * b, 1.0, 0.3); add(hat(0.06), t + k * b + b / 2 + sw, 1.0, 0.3)
+        add(gated_snare(0.32), t + b, 1.0); add(gated_snare(0.32), t + 3 * b, 1.0)
+        if bar % 2 == 1: add(hat(0.08, open_=True), t + 3.5 * b + sw, 1.0, -0.3)
+        if sec >= 1:                                                         # glidey lead melody
+            prev = None
+            for k, m in enumerate(lead[bar % 4]):
+                add(saw_lead(m, b * 0.6, prev), t + k * b * 2 / 3, 0.13, 0.15); prev = m
         t += 4 * b; bar += 1
 else:  # mystery
     bpm = 66; b = 60 / bpm
