@@ -5,14 +5,17 @@
   "openart": {
     "projectId": "PgTQH4L7MQtOosdyfze3",
     "folderId": "Mm05keBB3ydjrKXavo2O",
-    "model": "byte-plus-seedream-5-5",
+    "model": "nano-banana-2-1",
     "mode": "image2image",
-    "params": {"aspectRatio": "9:16", "resolution": "1.5K"},
-    "character_sheet": "resource:25PdFfvHvuONZM5DahZ8",
+    "params": {
+      "aspectRatio": "4:5",
+      "resolution": "2K"
+    },
+    "character_sheet": "resource:3QSyCq6IuvoPu696FMzO",
     "parallel_limit": 4
   },
   "current_series": 1,
-  "next_episode": 1,
+  "next_episode": 2,
   "series": [
     {
       "id": 1,
@@ -20,23 +23,36 @@
       "plan_file": "allgood/series-01.md",
       "episodes": {
         "1": {
-          "status": "ready_not_posted",
+          "status": "posted",
+          "posted_at": "2026-12-05",
+          "buffer_post_id": "6b13a4d4eaa13026b6421727",
           "images": [
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/02179644770189635c9db62ef7a9766eeb1c4efe709aaa9b5654f_1796447716816_a1b299c6.png",
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/02179644770262411300f35b2a874e35aceb4d35afb57b8c01f4e_1796447721423_97475c2d.png",
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/021796447704900373615d827d98655cdf28f8c9eebc817ec8e88_1796447721457_c8793b5e.png",
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/021796447707917651bcb683a664fec8e1b815c68d8e2decbdef2_1796447721525_c230dcfe.png",
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/0217964477663096408ead186a36b7a71ea661df61e4b0c5be787_1796447781816_c64c8751.png",
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/021796447768849c195b830dbec85207d05ecc18a972ce676b925_1796447786987_2bd7c533.png",
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/021796447769924682bfa727eaa8ae907bb4f408e14b63d7e34f1_1796447787226_1b4cb2f7.png",
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/02179644777047635b29c922ac7ba22cc26b6e12169d213554d45_1796447790074_ab5af8a1.png",
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/02179644783177970c18af9f89e89788c62dbe22223236158f055_1796447849725_fd97d837.png",
-            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/0217964478327798cdbdac5f420e20fe0e1829640806a22115507_1796447849893_febdaeee.png"
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449261885_a93dfa9a_1796449262302_0e144ce5.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449264271_58503f39_1796449264686_dbcafbb7.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449264864_4072828e_1796449265960_7cee1dd7.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449265244_3cf42d86_1796449265388_787a17a1.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449325170_58d25934_1796449325669_c51bcdd7.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449329077_6c982bd1_1796449329501_42fd55b7.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449390152_6e81f41b_1796449390426_9860e6c5.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449387915_da5522a2_1796449388282_f2169eaa.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449354946_f8e0ce69_1796449355386_eccc2dae.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449461025_27463fd3_1796449461506_af556c84.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449454406_d712cbc3_1796449454928_06027028.png"
           ],
-          "mom_reference": "resource:Ef5JLPyRmy8pdqLCBdeM"
+          "note": "human version; old animal version discarded (never posted)"
         }
-      }
+      },
+      "mom_reference": "resource:d0VQoPPT43PQHKtI1itr (ep1 last panel, Mom face) — character sheet also contains MOM"
     }
   ],
-  "used_story_premises": ["Boyfriend's mystery contact 'Mike from Work' + hotel -> it's her mom -> secret proposal"]
+  "used_story_premises": [
+    "Boyfriend's mystery contact 'Mike from Work' + hotel -> it's her mom -> secret proposal"
+  ],
+  "format": {
+    "cuts_per_episode": 11,
+    "structure": "1 title cover (big title 'CHEATING STORY ①' style: <SERIES GENRE TITLE> <circled episode number> + subtitle) + 10 story panels",
+    "style": "human characters, Korean comedy webtoon, bold clean black outlines, flat cel colors; text only in white speech bubbles / narration boxes"
+  },
+  "series_title_tag": "CHEATING STORY",
+  "new_series_requires_owner": true
 }
