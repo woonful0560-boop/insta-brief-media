@@ -43,7 +43,8 @@
           "buffer_twitter_post_id": "6b13a6bf553e4aa09cf0fdc6",
           "instagram_url": "https://www.instagram.com/p/Dgjj24JjvRa/",
           "buffer_reel_post_id": "6b13ae03791eaf0af25a04e0",
-          "instagram_reel_url": "https://www.instagram.com/reel/DgjoNoyh9Hn/"
+          "instagram_reel_url": "https://www.instagram.com/reel/DgjoNoyh9Hn/",
+          "buffer_reel_gta_post_id": "6b13b3b67dfe7571aa373699"
         }
       },
       "mom_reference": "resource:d0VQoPPT43PQHKtI1itr (ep1 last panel, Mom face) — character sheet also contains MOM",
@@ -61,5 +62,6 @@
   "series_title_tag": "CHEATING STORY",
   "new_series_requires_owner": true,
   "buffer_twitter_channel_id": "6b118b7d8541f09ecb316ab7",
-  "reels": "Every episode is also posted as a reel (Reels tab only, shouldShareToFeed false) via tools/make_toon_reel.py. Music: tools/toon_music.py, one mood per series (series[].bgm_mood), same track for all 3 episodes. Moods: drama (cheating/betrayal/suspense), romance (love story), comedy, family (heartwarming/tearjerker), mystery (horror/creepy), gta (open-world crime-game synthwave/G-funk; owner picked it for series 1 because GTA is trending)."
+  "reels": "Every episode is also posted as a reel (Reels tab only, shouldShareToFeed false) via tools/make_toon_reel.py. Music: tools/toon_music.py, one mood per series (series[].bgm_mood), same track for all 3 episodes. Moods: drama (cheating/betrayal/suspense), romance (love story), comedy, family (heartwarming/tearjerker), mystery (horror/creepy), gta (open-world crime-game synthwave/G-funk; owner picked it for series 1 because GTA is trending).",
+  "paused": "2026-12-05: owner paused the Mike from Work series (ep2/ep3 not posted) to post 옥탑방 고양이 first; owner deletes ep1 from Instagram himself. Scheduled task 'ALLGOOD 컷툰 자동 연재' disabled. Resume only when the owner says so."
 }
