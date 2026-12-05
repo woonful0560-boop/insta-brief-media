@@ -39,14 +39,22 @@ fh = ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-
 fs = ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf', 40)
 ff = ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf', 38)
 YEL = (255, 216, 77)
+# REEL_THEME=soft -> cream/pastel look for soft romance series (default: yellow/black comedy look)
+SOFT = os.environ.get('REEL_THEME') == 'soft'
+if SOFT:
+    fh = ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf', 84)
+    fs = ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf', 40)
+    BGC, HC, SC, LC, PILL, PT = (250, 243, 235), (38, 52, 92), (226, 112, 104), (214, 196, 182), (226, 112, 104), (255, 255, 255)
+else:
+    BGC, HC, SC, LC, PILL, PT = YEL, (0, 0, 0), (40, 40, 40), (0, 0, 0), (0, 0, 0), (255, 255, 255)
 for i, pp in enumerate(panels, 1):
-    c = Image.new('RGB', (1080, 1920), YEL); d = ImageDraw.Draw(c)
-    d.text((540, 135), header, font=fh, fill=(0, 0, 0), anchor='mm')
-    d.text((540, 232), sub, font=fs, fill=(40, 40, 40), anchor='mm')
-    d.rectangle((0, 286, 1079, 289), fill=(0, 0, 0)); d.rectangle((0, 1631, 1079, 1634), fill=(0, 0, 0))
+    c = Image.new('RGB', (1080, 1920), BGC); d = ImageDraw.Draw(c)
+    d.text((540, 135), header, font=fh, fill=HC, anchor='mm')
+    d.text((540, 232), sub, font=fs, fill=SC, anchor='mm')
+    d.rectangle((0, 286, 1079, 289), fill=LC); d.rectangle((0, 1631, 1079, 1634), fill=LC)
     c.paste(Image.open(pp), (0, 290))
-    d.rounded_rectangle((90, 1700, 990, 1810), radius=55, fill=(0, 0, 0))
-    d.text((540, 1755), footer, font=ff, fill=(255, 255, 255), anchor='mm')
+    d.rounded_rectangle((90, 1700, 990, 1810), radius=55, fill=PILL)
+    d.text((540, 1755), footer, font=ff, fill=PT, anchor='mm')
     c.save(f'{W}/f{i:02d}.png')
 
 os.chdir(W); n = len(panels); lst = open('list.txt', 'w')
