@@ -1,0 +1,42 @@
+{
+  "account": "@allgood_1_",
+  "buffer_channel_id": "6b116fb48541f09ecb2fdccb",
+  "buffer_org_id": "6b102c822fc67e30bc031d2a",
+  "openart": {
+    "projectId": "PgTQH4L7MQtOosdyfze3",
+    "folderId": "Mm05keBB3ydjrKXavo2O",
+    "model": "byte-plus-seedream-5-5",
+    "mode": "image2image",
+    "params": {"aspectRatio": "9:16", "resolution": "1.5K"},
+    "character_sheet": "resource:25PdFfvHvuONZM5DahZ8",
+    "parallel_limit": 4
+  },
+  "current_series": 1,
+  "next_episode": 1,
+  "series": [
+    {
+      "id": 1,
+      "title": "Who Is \"Mike from Work\"?",
+      "plan_file": "allgood/series-01.md",
+      "episodes": {
+        "1": {
+          "status": "ready_not_posted",
+          "images": [
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/02179644770189635c9db62ef7a9766eeb1c4efe709aaa9b5654f_1796447716816_a1b299c6.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/02179644770262411300f35b2a874e35aceb4d35afb57b8c01f4e_1796447721423_97475c2d.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/021796447704900373615d827d98655cdf28f8c9eebc817ec8e88_1796447721457_c8793b5e.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/021796447707917651bcb683a664fec8e1b815c68d8e2decbdef2_1796447721525_c230dcfe.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/0217964477663096408ead186a36b7a71ea661df61e4b0c5be787_1796447781816_c64c8751.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/021796447768849c195b830dbec85207d05ecc18a972ce676b925_1796447786987_2bd7c533.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/021796447769924682bfa727eaa8ae907bb4f408e14b63d7e34f1_1796447787226_1b4cb2f7.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/02179644777047635b29c922ac7ba22cc26b6e12169d213554d45_1796447790074_ab5af8a1.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/02179644783177970c18af9f89e89788c62dbe22223236158f055_1796447849725_fd97d837.png",
+            "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/0217964478327798cdbdac5f420e20fe0e1829640806a22115507_1796447849893_febdaeee.png"
+          ],
+          "mom_reference": "resource:Ef5JLPyRmy8pdqLCBdeM"
+        }
+      }
+    }
+  ],
+  "used_story_premises": ["Boyfriend's mystery contact 'Mike from Work' + hotel -> it's her mom -> secret proposal"]
+}
