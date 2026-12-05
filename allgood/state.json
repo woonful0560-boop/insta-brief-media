@@ -39,7 +39,9 @@
             "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449461025_27463fd3_1796449461506_af556c84.png",
             "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/image_1796449454406_d712cbc3_1796449454928_06027028.png"
           ],
-          "note": "human version; old animal version discarded (never posted)"
+          "note": "human version; old animal version discarded (never posted)",
+          "buffer_twitter_post_id": "6b13a6bf553e4aa09cf0fdc6",
+          "instagram_url": "https://www.instagram.com/p/Dgjj24JjvRa/"
         }
       },
       "mom_reference": "resource:d0VQoPPT43PQHKtI1itr (ep1 last panel, Mom face) — character sheet also contains MOM"
@@ -54,5 +56,6 @@
     "style": "human characters, Korean comedy webtoon, bold clean black outlines, flat cel colors; text only in white speech bubbles / narration boxes"
   },
   "series_title_tag": "CHEATING STORY",
-  "new_series_requires_owner": true
+  "new_series_requires_owner": true,
+  "buffer_twitter_channel_id": "6b118b7d8541f09ecb316ab7"
 }
