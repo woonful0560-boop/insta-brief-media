@@ -1,0 +1,16 @@
+{
+  "series": "FOUR UNDER ONE ROOF",
+  "account": "@allgood_1_",
+  "plan_file": "rooftop/series-plan.md",
+  "schedule": "Wed + Sat ~09:37 KST, one episode per run",
+  "next_episode": 2,
+  "total_episodes": 20,
+  "buffer": {"org": "6b102c822fc67e30bc031d2a", "instagram_channel": "6b116fb48541f09ecb2fdccb"},
+  "openart": {"projectId": "PgTQH4L7MQtOosdyfze3", "folderId": "Mm05keBB3ydjrKXavo2O", "model": "nano-banana-2", "mode": "image2image", "aspectRatio": "4:5", "resolution": "2K", "character_sheet": "resource:Xa4Ki96qYLJtXnH11Qog"},
+  "music": {"file": null, "start_seconds": 0, "fallback_mood": "romance", "note": "Owner picks the music. Put the owner's track in rooftop/music/ and set file to its repo path; the same track is used for every episode until the owner changes it."},
+  "episodes": {
+    "1": {"title": "The Double Booking", "status": "posted", "posted_at": "2026-12-05",
+          "buffer_post_id": "6b13b482a9e9f3efc00c7441", "buffer_reel_post_id": "6b13b4a1eaa13026b648c22d",
+          "images_file": "rooftop/ep01-urls.txt"}
+  }
+}

@@ -1,5 +1,5 @@
 """ALLGOOD (Toonman) comic reel builder.
-usage: python3 tools/make_toon_reel.py <episode dir> "<HEADER>" "<subtitle>" "<footer>" <out reel.mp4> [music mood: drama|romance|comedy|family|mystery]
+usage: python3 tools/make_toon_reel.py <episode dir> "<HEADER>" "<subtitle>" "<footer>" <out reel.mp4> [music mood: drama|romance|comedy|family|mystery  OR a path to an audio file]
 <episode dir> must hold the cloud-browser captures tNN_a.png (top half) and tNN_b.png (bottom half), NN = 01..11.
 Each capture is the region [100,151,1200,842] (1100x691) of a 1300x992 viewport showing
 images.weserv.nl/?url=<openart png without https://>&w=1080&cx=0&cy=0&cw=1080&ch=671&output=png   (top)
@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 src, header, sub, footer, out = sys.argv[1:6]
 mood = sys.argv[6] if len(sys.argv) > 6 else 'drama'
+MUSIC_FILE = os.path.abspath(mood) if os.path.isfile(mood) else None  # owner-chosen track instead of a mood
 src = os.path.abspath(src); out = os.path.abspath(out)
 tools = os.path.dirname(os.path.abspath(__file__))
 BG = (14, 14, 14)
@@ -67,7 +68,14 @@ for i in range(1, n + 1):
 lst.close()
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'list.txt', '-c', 'copy', 'v.mp4'], check=True)
 dur = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', 'v.mp4'], capture_output=True, text=True).stdout.strip()
-subprocess.run(['python3', f'{tools}/toon_music.py', mood, dur, 'bgm.wav'], check=True)
+if MUSIC_FILE:
+    # custom music file chosen by the owner (path given instead of a mood). Optional MUSIC_START=<seconds> skips the intro.
+    mf = MUSIC_FILE
+    d = float(dur); st = os.environ.get('MUSIC_START', '0')
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-stream_loop', '-1', '-ss', st, '-i', os.path.abspath(mf), '-t', dur,
+                    '-af', f'afade=t=in:st=0:d=0.8,afade=t=out:st={max(d-2.0, 0)}:d=2.0', '-ar', '44100', '-ac', '2', 'bgm.wav'], check=True)
+else:
+    subprocess.run(['python3', f'{tools}/toon_music.py', mood, dur, 'bgm.wav'], check=True)
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', 'v.mp4', '-i', 'bgm.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k',
                 '-af', 'loudnorm=I=-18:TP=-2', '-shortest', out], check=True)
 shutil.rmtree(W)
