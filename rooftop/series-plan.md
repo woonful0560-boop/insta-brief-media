@@ -3,12 +3,15 @@
 Original story (inspired only by the common "forced rooftop cohabitation" rom-com trope; never copy any existing drama's plot, names, scenes or dialogue).
 Setting: a small rooftop house (oktapbang) on an old building in Seoul. Tone: soft, sweet, funny, heart-fluttering K-romance.
 
-## Fixed art style (owner loves it — never change)
-Soft romantic Korean instatoon: thin delicate brown-gray pencil-like lineart, soft muted pastel colors, warm cream off-white tones,
-minimal soft shading, gentle pink blush, airy dreamy cozy mood, simple light backgrounds. Text only inside clean white rounded
-speech bubbles (thin brown outline) or white rectangular narration boxes, English, max 9 words each.
-Every panel prompt starts with: "Single panel of a soft romantic Korean instatoon webtoon. STYLE: thin delicate brown-gray pencil-like lineart, soft muted pastel colors, warm cream off-white tones, minimal soft shading, gentle pink blush, airy dreamy cozy mood."
-Reference: character sheet resource:Xa4Ki96qYLJtXnH11Qog (always pass it). Model nano-banana-2, image2image, 4:5, 2K.
+## Fixed art style (changed 2026-12-07 — readers said ep1 didn't match the character sheet; owner chose this, never change)
+Premium Korean manhwa romance look, IDENTICAL to the character sheet (which was made with Seedream 5 Pro): contemporary colorful 2D webtoon
+illustration, crisp elegant clean linework, soft cel shading, rich but tasteful colors, glossy detailed hair, attractive expressive natural faces,
+same face shapes/proportions as the sheet, polished editorial finish. NOT the old thin pencil / washed-out pastel look.
+Text only inside large clean white rounded speech bubbles (thin dark outline) or white rectangular narration boxes, bold readable black text, English, max 9 words each.
+Every panel prompt starts with: "Single panel of a premium Korean manhwa romantic comedy webtoon, drawn in EXACTLY the same art style as the reference character sheet: contemporary colorful 2D webtoon illustration, crisp elegant clean linework, soft cel shading, rich but tasteful colors, glossy detailed hair, attractive expressive natural faces, polished editorial finish."
+and ends with: "Keep text and faces away from the top and bottom 6% edges. No other text, no name labels, no watermark."
+Reference: character sheet resource:Xa4Ki96qYLJtXnH11Qog (always pass it). Model byte-plus-seedream-5-pro, image2image, aspectRatio 3:4 (4:5 is not offered), 2K, 60 credits/image.
+Images are 3:4; they are converted to 4:5 (1080x1341) by cropping ~3% top and bottom during the weserv capture (cy offset 45), and the 4:5 panels are what gets posted.
 
 ## Cast (all adults, late 20s) — describe outfits explicitly in every panel
 - MINA: East Asian woman, shoulder-length wavy dark brown hair with soft bangs, brown eyes; coral cardigan over cream top, coral mini skirt (home: cream sweater). Aspiring webtoon artist, clever, teasing.
