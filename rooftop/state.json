@@ -35,7 +35,7 @@
       "buffer_reel_post_id": "6b13b4a1eaa13026b648c22d",
       "images_file": "rooftop/ep01-urls.txt",
       "v2": {
-        "status": "ready_not_posted",
+        "status": "used_for_hook_reel",
         "style": "seedream manhwa",
         "dir": "rooftop/ep01v2-reel",
         "panels": [
@@ -53,7 +53,14 @@
         ],
         "reel": "rooftop/ep01v2-reel/reel.mp4",
         "note": "Redrawn ep1 in the character-sheet style; waiting for owner OK to post (owner deletes the old ep1 posts)."
+      },
+      "hook_reel": {
+        "file": "rooftop/ep01-hook/reel.mp4",
+        "hook_panel": 4,
+        "status": "scheduled",
+        "scheduled_for": "2026-12-08T09:37:00+09:00"
       }
     }
-  }
+  },
+  "reel_format": "Hook reel since 2026-12-07 (owner: 'add a provocative scene early'): tools/make_hook_reel.py, cold open with the most shocking panel + 2-line hook text, cover skipped, ~22 s. Reels hidden from grid (shouldShareToFeed false)."
 }
