@@ -92,7 +92,10 @@
           "caption": "A: the man with keys. B: the woman. Who?"
         }
       ],
-      "credits_used": 106
+      "credits_used": 106,
+      "blocked_log": [
+        "2026-12-08 manual run: still no mcp__remote-browser__* tools; review/capture blocked again, nothing posted, no credits spent."
+      ]
     }
   },
   "used_premises": [
