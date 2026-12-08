@@ -1,0 +1,101 @@
+{
+  "series": "CHOOSE-YOUR-ANSWER MYSTERY",
+  "bible": "mystery/bible.md",
+  "next_episode": 1,
+  "buffer": {
+    "org": "6b102c822fc67e30bc031d2a",
+    "channel": "6b116fb48541f09ecb2fdccb"
+  },
+  "openart": {
+    "projectId": "PgTQH4L7MQtOosdyfze3",
+    "folderId": null,
+    "model": "gpt-image-2-5-flare",
+    "mode": "image2image",
+    "aspectRatio": "4:5",
+    "resolutionTier": "2k",
+    "quality": "medium",
+    "credits_per_image": 12,
+    "style_reference": "resource:f2qjwGBOnXlfrQuZHsEu",
+    "style_reference_thumb": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-1_1796709396304_85456614.webp",
+    "style_reference_reviewed": false,
+    "why": "Cheapest model with native 4:5 (12 cr i2i / 10 cr t2i at 2k medium), strong prompt adherence and reliable 'no text' compliance; Seedream 5.5 is cheaper but has no 4:5."
+  },
+  "episodes": {
+    "1": {
+      "title": "THE SECOND MANAGER",
+      "part": 1,
+      "premise": "2:13 AM, two people in identical grey jackets both claim to be the building manager; the man says gas leak, open up; the woman says don't; his jacket is soaked though it hasn't rained; both have a key.",
+      "options": {
+        "A": "Trust the man with the keys (open the door)",
+        "B": "Trust the woman with the clipboard"
+      },
+      "planned_reveal": "B. The woman is the real manager; the man is the previous tenant who kept a copied key and has been sleeping in the flooded basement storage (wet jacket). Episode 2 reveals this and opens the elevator 'floor that doesn't exist' dilemma.",
+      "hook": "2:13 AM. Two building managers at my door.",
+      "status": "ready_not_posted",
+      "blocked_reason": "2026-12-08 run: no cloud browser tools (mcp__remote-browser__*) in session, so the mandatory image review and full-res capture could not run. Images are generated but NOT reviewed.",
+      "reviewed": false,
+      "images": [
+        {
+          "key": "title",
+          "resource_id": "yLYeyw0zW0rTqRPMS2HL",
+          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709448251_cf596636.webp",
+          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709448073_c601200e.png",
+          "caption": "THE SECOND MANAGER"
+        },
+        {
+          "key": "s1",
+          "resource_id": "ivWd0X2gL2EuZfasB3YH",
+          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709449794_2bea99aa.webp",
+          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709449630_d721e3bb.png",
+          "caption": "2:13 AM. Two building managers at my door."
+        },
+        {
+          "key": "s2",
+          "resource_id": "c6OReF8wkvoB2xNX00wt",
+          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709452885_a3a62d25.webp",
+          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709452673_60495f2e.png",
+          "caption": "One knock woke me. Then a second one."
+        },
+        {
+          "key": "s3",
+          "resource_id": "C1ljNPjCJUlb6MGLckmz",
+          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709456551_a3137d27.webp",
+          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709456342_86caeaf2.png",
+          "caption": "He said: \"Gas leak. Open up. Now.\""
+        },
+        {
+          "key": "s4",
+          "resource_id": "RE4IMTacq2yRGjznGB7C",
+          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709559241_63d2bd1e.webp",
+          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709559029_48431cc4.png",
+          "caption": "She said: \"Don't. I'm the real manager.\""
+        },
+        {
+          "key": "s5",
+          "resource_id": "1tTivHJFktyWW5afn2hI",
+          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709563584_e0c34aab.webp",
+          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709563393_506b6c71.png",
+          "caption": "His jacket was soaked. No rain all week."
+        },
+        {
+          "key": "s6",
+          "resource_id": "GlNDHV28HFnGfdvTOehU",
+          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709560742_be5e24af.webp",
+          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709560310_184a0e83.png",
+          "caption": "Then I heard it. Both had a key."
+        },
+        {
+          "key": "s7",
+          "resource_id": "VMSyVDy5PanwhQU4KbrC",
+          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709564377_dd678238.webp",
+          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709564161_26d82952.png",
+          "caption": "A: the man with keys. B: the woman. Who?"
+        }
+      ],
+      "credits_used": 106
+    }
+  },
+  "used_premises": [
+    "two building managers at the door"
+  ]
+}
