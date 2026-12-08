@@ -1,7 +1,7 @@
 {
   "series": "CHOOSE-YOUR-ANSWER MYSTERY",
   "bible": "mystery/bible.md",
-  "next_episode": 1,
+  "next_episode": 2,
   "buffer": {
     "org": "6b102c822fc67e30bc031d2a",
     "channel": "6b116fb48541f09ecb2fdccb"
@@ -17,7 +17,7 @@
     "credits_per_image": 12,
     "style_reference": "resource:f2qjwGBOnXlfrQuZHsEu",
     "style_reference_thumb": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-1_1796709396304_85456614.webp",
-    "style_reference_reviewed": false,
+    "style_reference_reviewed": true,
     "why": "Cheapest model with native 4:5 (12 cr i2i / 10 cr t2i at 2k medium), strong prompt adherence and reliable 'no text' compliance; Seedream 5.5 is cheaper but has no 4:5."
   },
   "episodes": {
@@ -31,9 +31,8 @@
       },
       "planned_reveal": "B. The woman is the real manager; the man is the previous tenant who kept a copied key and has been sleeping in the flooded basement storage (wet jacket). Episode 2 reveals this and opens the elevator 'floor that doesn't exist' dilemma.",
       "hook": "2:13 AM. Two building managers at my door.",
-      "status": "ready_not_posted",
-      "blocked_reason": "2026-12-08 scheduled run: curl to cdn.openart.ai and images.weserv.nl both refused by the environment proxy (CONNECT tunnel 403); no mcp__remote-browser__* tools. Images still not downloaded/reviewed.",
-      "reviewed": false,
+      "status": "scheduled",
+      "reviewed": true,
       "images": [
         {
           "key": "title",
@@ -96,8 +95,15 @@
       "blocked_log": [
         "2026-12-08 manual run: still no mcp__remote-browser__* tools; review/capture blocked again, nothing posted, no credits spent.",
         "2026-12-08 scheduled run (~15:19 UTC): allowlist not in effect (cdn.openart.ai + images.weserv.nl -> proxy 403), no browser tools; nothing posted, no credits spent.",
-        "2026-12-08 owner manual run: still proxy 403 'no rule or network setting allows this host' for cdn.openart.ai and images.weserv.nl; no browser tools; nothing posted, 0 credits."
-      ]
+        "2026-12-08 owner manual run: still proxy 403 'no rule or network setting allows this host' for cdn.openart.ai and images.weserv.nl; no browser tools; nothing posted, 0 credits.",
+        "2026-12-08 15:30 KST owner chat: captured via cloud browser, built with tools/make_mystery_reel.py, scheduled on Buffer."
+      ],
+      "scheduled_for": "2026-12-08T12:07:00Z (reel), 12:17Z (carousel)",
+      "buffer_post_ids": {
+        "reel": "6b17a306ee2d0d488219548a",
+        "carousel": "6b17a311ee2d0d488219587f"
+      },
+      "built_commit": "710ea50ef4cbab20626d25259f9ae466c718fefb"
     }
   },
   "used_premises": [
