@@ -1,0 +1,6 @@
+{"env":"hallway","camera":{"pos":[0,1.35,4.2],"look":[0,1.25,-3],"fov":42},
+ "mood":{"fog":0.09,"exposure":1.0},
+ "figures":[{"pos":[-0.4,-1.2],"rot":8,"color":"#1a1e24","skin":"#1d1a18","prop":"keys","pose":"hold","h":1.82},
+            {"pos":[0.45,-1.5],"rot":-10,"build":"female","color":"#1b1e22","skin":"#1d1a18","prop":"clipboard","pose":"hold","h":1.66}],
+ "lights":[{"type":"spot","pos":[0,2.0,-5.5],"target":[0,1.3,0],"intensity":90,"dist":14,"angle":30,"color":"#f2a541","shadow":true},
+           {"type":"point","pos":[0,0.4,-9],"intensity":8,"dist":8,"color":"#c0283a"}]}

@@ -1,0 +1,7 @@
+{"env":"none","camera":{"pos":[0,1.4,3.4],"look":[0,1.2,0],"fov":40},
+ "props":[{"type":"box","size":[6,0.02,6],"pos":[0,0,0],"color":"#141618","rough":0.3,"metal":0.2},
+          {"type":"box","size":[6,3,0.1],"pos":[0,1.5,-0.2],"color":"#1a1f23"},
+          {"type":"door","pos":[0,0,-0.12],"rot":0}],
+ "silhouettes":[{"pos":[-1.35,0,-0.1],"color":"#f2a541","figure":{"prop":"keys","pose":"stand","h":1.82}},
+                {"pos":[1.35,0,-0.1],"color":"#58c4ce","figure":{"build":"female","prop":"clipboard","pose":"hold","h":1.66}}],
+ "figures":[{"pos":[0,1.2],"rot":180,"build":"hooded","h":1.75}]}
