@@ -95,7 +95,8 @@
       "credits_used": 106,
       "blocked_log": [
         "2026-12-08 manual run: still no mcp__remote-browser__* tools; review/capture blocked again, nothing posted, no credits spent.",
-        "2026-12-08 scheduled run (~15:19 UTC): allowlist not in effect (cdn.openart.ai + images.weserv.nl -> proxy 403), no browser tools; nothing posted, no credits spent."
+        "2026-12-08 scheduled run (~15:19 UTC): allowlist not in effect (cdn.openart.ai + images.weserv.nl -> proxy 403), no browser tools; nothing posted, no credits spent.",
+        "2026-12-08 owner manual run: still proxy 403 'no rule or network setting allows this host' for cdn.openart.ai and images.weserv.nl; no browser tools; nothing posted, 0 credits."
       ]
     }
   },
