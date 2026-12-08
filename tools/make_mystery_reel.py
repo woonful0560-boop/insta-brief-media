@@ -73,7 +73,7 @@ for i, s in enumerate(scenes):
     d.text((540, 1300), f'{i + 1}/{n}', font=F('Poppins-Medium.ttf', 28), fill=(200, 200, 200), anchor='mm', stroke_width=2, stroke_fill=(0, 0, 0))
     slides.append(c)
 c = Image.new('RGB', (1080, 1350), BG); d = ImageDraw.Draw(c)
-d.text((540, 260), 'WHO DO YOU TRUST?', font=ImageFont.truetype(ANTON, 104), fill=WHITE, anchor='mm')
+d.text((540, 260), cfg.get('question', 'WHO DO YOU TRUST?'), font=ImageFont.truetype(ANTON, 104), fill=WHITE, anchor='mm')
 for k, (lab, txt, col, y) in enumerate([('A', A, AMBER, 470), ('B', B, TEAL, 800)]):
     d.rounded_rectangle((90, y, 990, y + 270), radius=36, outline=col, width=6)
     d.text((170, y + 135), lab, font=ImageFont.truetype(ANTON, 150), fill=col, anchor='mm')

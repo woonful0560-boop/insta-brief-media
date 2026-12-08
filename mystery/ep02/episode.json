@@ -1,0 +1,12 @@
+{"title": "The Second Manager", "part": 2, "cover": "t01",
+ "question": "WHAT DO YOU DO?",
+ "A": "Step out", "B": "Hit the alarm",
+ "scenes": [
+  {"img": "t02", "caption": "The answer was B. She was the real manager."},
+  {"img": "t03", "caption": "He was the old tenant. He kept a copied key."},
+  {"img": "t04", "caption": "He'd been sleeping in the flooded basement."},
+  {"img": "t05", "caption": "That's why his jacket was soaked."},
+  {"img": "t06", "caption": "Next night, I took the elevator down."},
+  {"img": "t07", "caption": "It stopped at a floor that doesn't exist."},
+  {"img": "t08", "caption": "A calm voice: \"Step out. You're expected.\""}
+ ]}

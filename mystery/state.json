@@ -1,7 +1,7 @@
 {
   "series": "CHOOSE-YOUR-ANSWER MYSTERY",
   "bible": "mystery/bible.md",
-  "next_episode": 2,
+  "next_episode": 3,
   "buffer": {
     "org": "6b102c822fc67e30bc031d2a",
     "channel": "6b116fb48541f09ecb2fdccb"
@@ -31,7 +31,7 @@
       },
       "planned_reveal": "B. The woman is the real manager; the man is the previous tenant who kept a copied key and has been sleeping in the flooded basement storage (wet jacket). Episode 2 reveals this and opens the elevator 'floor that doesn't exist' dilemma.",
       "hook": "2:13 AM. Two building managers at my door.",
-      "status": "scheduled",
+      "status": "posted (reel 2026-12-08 15:39 KST); carousel slot replaced by ep2",
       "reviewed": true,
       "images": [
         {
@@ -106,9 +106,34 @@
       "built_commit": "710ea50ef4cbab20626d25259f9ae466c718fefb",
       "posted_at": "2026-12-08T12:07:00Z",
       "image_path": "A-openart"
+    },
+    "2": {
+      "title": "THE SECOND MANAGER — PART 2",
+      "part": 2,
+      "reveal": "B. The woman is the real manager; the man is the old tenant with a copied key who slept in the flooded basement (wet jacket).",
+      "options": {
+        "A": "Step out",
+        "B": "Hit the alarm"
+      },
+      "premise": "Elevator stops at a floor that doesn't exist; a calm voice: 'Step out. You're expected.'",
+      "planned_reveal": "to be decided in ep3 (bible idea: elevator floor)",
+      "openart_resources": [
+        "co8CV84tyZr3S3cbRV7m",
+        "fm71TM9DONyjYDPtKQi6",
+        "LAWWcp0FQG0qnvXJ6B4p",
+        "zjKNOQNuzD36DjmEM3FR",
+        "Vhm4IADxl7NN9mIPZQeA",
+        "NT2JCWrQ6Rys4I0mBM23",
+        "8oH6AUPboIMboE2eoa1K",
+        "8ZmWb7b9fCIJ83HnyrwJ"
+      ],
+      "credits_used": 96,
+      "status": "built",
+      "scheduled_for": "2026-12-09 21:07 KST reel, 21:17 KST carousel"
     }
   },
   "used_premises": [
-    "two building managers at the door"
+    "two building managers at the door",
+    "elevator stops at a floor that doesn't exist"
   ]
 }
