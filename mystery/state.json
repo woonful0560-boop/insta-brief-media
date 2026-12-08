@@ -32,7 +32,7 @@
       "planned_reveal": "B. The woman is the real manager; the man is the previous tenant who kept a copied key and has been sleeping in the flooded basement storage (wet jacket). Episode 2 reveals this and opens the elevator 'floor that doesn't exist' dilemma.",
       "hook": "2:13 AM. Two building managers at my door.",
       "status": "ready_not_posted",
-      "blocked_reason": "2026-12-08 run: no cloud browser tools (mcp__remote-browser__*) in session, so the mandatory image review and full-res capture could not run. Images are generated but NOT reviewed.",
+      "blocked_reason": "2026-12-08 scheduled run: curl to cdn.openart.ai and images.weserv.nl both refused by the environment proxy (CONNECT tunnel 403); no mcp__remote-browser__* tools. Images still not downloaded/reviewed.",
       "reviewed": false,
       "images": [
         {
@@ -94,7 +94,8 @@
       ],
       "credits_used": 106,
       "blocked_log": [
-        "2026-12-08 manual run: still no mcp__remote-browser__* tools; review/capture blocked again, nothing posted, no credits spent."
+        "2026-12-08 manual run: still no mcp__remote-browser__* tools; review/capture blocked again, nothing posted, no credits spent.",
+        "2026-12-08 scheduled run (~15:19 UTC): allowlist not in effect (cdn.openart.ai + images.weserv.nl -> proxy 403), no browser tools; nothing posted, no credits spent."
       ]
     }
   },
