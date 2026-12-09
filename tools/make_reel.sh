@@ -34,4 +34,14 @@ ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -c copy v.mp4
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4)
 python3 "$TOOLS/music.py" "$DUR"
 ffmpeg -y -loglevel error -i v.mp4 -i bgm.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -af "loudnorm=I=-18:TP=-2" -shortest "$OUT"
+# 2026-12-09 owner rules: 1-second hook + YouTube CTA in the last 3 s (tools/reel_finish.py).
+# REEL_HOOK = <=3-word hook (default: HEADER), REEL_MARK = circle:X,Y,R | arrow:X,Y (default arrow at the cover headline),
+# REEL_CTA (default YouTube line), REEL_VOICE = narration.wav (optional). Set REEL_FINISH=0 to skip.
+if [ "${REEL_FINISH:-1}" != "0" ]; then
+  HOOK=${REEL_HOOK:-$(echo "$HEADER" | awk '{print $1" "$2" "$3}' | sed 's/ *$//')}
+  VOICE_ARGS=(); [ -n "$REEL_VOICE" ] && VOICE_ARGS=(--voice "$(realpath "$REEL_VOICE")")
+  mv "$OUT" "$W/base.mp4"
+  python3 "$TOOLS/reel_finish.py" --in "$W/base.mp4" --out "$OUT" --hook "$HOOK" --mark "${REEL_MARK:-arrow:620,760}" \
+    --mood news --cta "${REEL_CTA:-Watch the full breakdown on YouTube}" "${VOICE_ARGS[@]}"
+fi
 echo "reel ok: $OUT"

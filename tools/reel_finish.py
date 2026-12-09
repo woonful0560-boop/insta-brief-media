@@ -14,7 +14,7 @@ What it does (first second = hook):
   2. 0.0-2.0 s yellow #FFD600 box at the top with <=3 words, black heavy bold.
   3. 0.0-1.5 s thick red circle or arrow (or a 50:50 split for 0.0-1.0 s with a white divider + A / B tags).
   4. SFX: whoosh at 0.0 s, pop at 0.5 s (synthesized, royalty-free).
-  5. Audio: voice 100 % + SFX 90 % + music 15 %; loudness -14 LUFS.
+  5. Audio: voice (-16 LUFS) + SFX 90 % + music 15 % of voice level (40 % if no voice); limiter.
   6. Optional CTA bar over the last 3 s.
 Never put a real person's photo or face in --split / base footage (owner rule).
 """
@@ -165,16 +165,19 @@ def main():
             run(['python3', f'{TOOLS}/toon_music.py', a.mood or 'mystery', f'{dur:.2f}', music])
     inputs += ['-i', f'{T}/sfx.wav', '-stream_loop', '-1', '-i', music]
     sfx_i, mus_i = idx, idx + 1; idx += 2
+    # music level: 15 % under the voice (owner rule). Without a voice track a 15 % bed is near-silent,
+    # so fall back to 40 % and print a warning (report "TTS 없음").
+    mvol = 0.15 if a.voice else 0.40
     af = (f"[{sfx_i}:a]aformat=sample_rates={SR}:channel_layouts=stereo,volume=0.9[sx];"
-          f"[{mus_i}:a]aformat=sample_rates={SR}:channel_layouts=stereo,atrim=0:{dur:.2f},volume=0.15,"
+          f"[{mus_i}:a]aformat=sample_rates={SR}:channel_layouts=stereo,atrim=0:{dur:.2f},loudnorm=I=-16:TP=-2,volume={mvol},"
           f"afade=t=out:st={max(dur - 1.5, 0):.2f}:d=1.5[mu];")
     mix = '[sx][mu]'; n = 2
     if a.voice:
         inputs += ['-i', a.voice]
         ms = int(a.voice_start * 1000)
-        af += f"[{idx}:a]aformat=sample_rates={SR}:channel_layouts=stereo,adelay={ms}|{ms},volume=1.0[vo];"
+        af += f"[{idx}:a]aformat=sample_rates={SR}:channel_layouts=stereo,loudnorm=I=-16:TP=-2,adelay={ms}|{ms}[vo];"
         mix += '[vo]'; n += 1; idx += 1
-    af += f"{mix}amix=inputs={n}:normalize=0:duration=longest,atrim=0:{dur:.2f},loudnorm=I=-14:TP=-1.5[aout]"
+    af += f"{mix}amix=inputs={n}:normalize=0:duration=longest,atrim=0:{dur:.2f},alimiter=limit=0.89[aout]"
 
     run(['ffmpeg', '-y', '-loglevel', 'error', *inputs, '-filter_complex', v + ';' + af if not v.endswith(';') else v + af,
          '-map', '[vout]', '-map', '[aout]', '-t', f'{dur:.2f}', '-c:v', 'libx264', '-crf', '19', '-preset', 'veryfast',
