@@ -1,4 +1,4 @@
-# @lazyops.ai — Week 1 Execution Package
+# @lazyops.ai_ — Week 1 Execution Package
 
 Tone: deadpan US operator. "I'm not a genius. I'm lazy, so I built a system."
 

@@ -5,7 +5,7 @@ OUT=sys.argv[1]
 KST=timezone(timedelta(hours=9))
 def kst(s): return datetime.fromisoformat(s).astimezone(KST).strftime("%Y-%m-%d %H:%M KST")
 def est(s): return datetime.fromisoformat(s).strftime("%a %b %d, %I:%M %p EST")
-L=["# @lazyops.ai — Week 1 Execution Package","","Tone: deadpan US operator. \"I'm not a genius. I'm lazy, so I built a system.\"",""]
+L=["# @lazyops.ai_ — Week 1 Execution Package","","Tone: deadpan US operator. \"I'm not a genius. I'm lazy, so I built a system.\"",""]
 for k,r in enumerate(REELS,1):
     L+=[f"## {r['title']}",f"**Slot:** {est(r['slot_est'])} ({kst(r['slot_est'])}) · Buffer → Instagram Reel · file `reels/{r['id']}.mp4`","",
         "### Hook (0–3s)",f"> {r['cuts'][0][0]} {r['cuts'][1][0]}","","### On-screen captions (1.5s per cut)","","| # | Time | Caption |","|---|---|---|"]

@@ -91,7 +91,7 @@ def reel_frame(reel, i, path):
     im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im); grid(d, W, H)
     text, kind = reel["cuts"][i]; n = len(reel["cuts"])
     d.rectangle([0, 0, W, 10], fill=(30, 34, 40)); d.rectangle([0, 0, int(W * (i + 1) / n), 10], fill=MINT)
-    d.text((70, 110), "@lazyops.ai", font=font("SemiBold", 40), fill=MINT)
+    d.text((70, 110), "@lazyops.ai_", font=font("SemiBold", 40), fill=MINT)
     d.text((W - 70 - d.textlength(f"{i+1:02d}/{n}", font=font("Medium", 36)), 112), f"{i+1:02d}/{n}", font=font("Medium", 36), fill=DIM)
     size = 104 if kind in ("hook", "punch") else (80 if kind == "cta" else 92)
     f = font("ExtraBold", size)
@@ -139,7 +139,7 @@ def render_reel(reel):
 def slide(s, i, n, path):
     W, H = 1080, 1350
     im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im); grid(d, W, H)
-    d.text((80, 80), "@lazyops.ai", font=font("SemiBold", 34), fill=MINT)
+    d.text((80, 80), "@lazyops.ai_", font=font("SemiBold", 34), fill=MINT)
     pg = f"{i+1}/{n}"; d.text((W - 80 - d.textlength(pg, font=font("Medium", 32)), 82), pg, font=font("Medium", 32), fill=DIM)
     d.text((80, 220), s["kicker"], font=font("Bold", 34), fill=MINT)
     d.rectangle([80, 275, 180, 283], fill=MINT)
