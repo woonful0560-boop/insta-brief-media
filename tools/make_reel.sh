@@ -25,7 +25,8 @@ cd "$W"
 for f in $(ls f[0-9][0-9].png); do i=${f:1:2}
   d=3.2; [ $i = 01 ] && d=3.5; [ $i = $LAST ] && d=4.5
   fo=$(python3 -c "print($d-0.3)")
-  ffmpeg -y -loglevel error -framerate 30 -i f$i.png -vf "format=yuv420p,loop=-1:1,trim=duration=$d,zoompan=z='min(zoom+0.0006,1.04)':d=1:s=1080x1920:fps=30,fade=in:st=0:d=0.3,fade=out:st=$fo:d=0.3" -c:v libx264 -crf 20 -preset veryfast -pix_fmt yuv420p -r 30 tmp_$i.mp4
+  fi_=",fade=in:st=0:d=0.3"; [ $i = 01 ] && fi_=""   # first frame must be visible at t=0 (hook rule 2026-12-09)
+  ffmpeg -y -loglevel error -framerate 30 -i f$i.png -vf "format=yuv420p,loop=-1:1,trim=duration=$d,zoompan=z='min(zoom+0.0006,1.04)':d=1:s=1080x1920:fps=30$fi_,fade=out:st=$fo:d=0.3" -c:v libx264 -crf 20 -preset veryfast -pix_fmt yuv420p -r 30 tmp_$i.mp4
   mv tmp_$i.mp4 s$i.mp4
   echo "file 's$i.mp4'" >> list.txt
 done

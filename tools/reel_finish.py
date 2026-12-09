@@ -4,7 +4,7 @@ usage:
   python3 tools/reel_finish.py --in base.mp4 --out reel.mp4 --hook "99% PICK WRONG"
       [--mark circle:X,Y,R | arrow:X,Y | none]   (pixel coords on the 1080x1920 frame; default circle at center)
       [--split a.png,b.png]                        (50:50 comparison shown for 0.0-1.0 s instead of the mark)
-      [--music bgm.wav | --mood mystery]           (own music only; mixed at 15 %)
+      [--music bgm.wav | --mood mystery|drama|...|news] (own music only; mixed at 15 %; news = tools/music.py)
       [--voice narration.wav --voice-start 0.6]    (English TTS narration = main audio, 100 %)
       [--cta "Watch the full breakdown on YouTube"] (end card text for the last 3 s)
       [--shorts out_dir]                           (also writes YouTube Shorts / TikTok copy + spec check)
@@ -159,7 +159,10 @@ def main():
     music = a.music
     if not music:
         music = f'{T}/bgm.wav'
-        run(['python3', f'{TOOLS}/toon_music.py', a.mood or 'mystery', f'{dur:.2f}', music])
+        if a.mood == 'news':  # 1nvestingforever cinematic style (music.py writes bgm.wav in cwd)
+            subprocess.run(['python3', f'{TOOLS}/music.py', f'{dur:.2f}'], check=True, cwd=T)
+        else:
+            run(['python3', f'{TOOLS}/toon_music.py', a.mood or 'mystery', f'{dur:.2f}', music])
     inputs += ['-i', f'{T}/sfx.wav', '-stream_loop', '-1', '-i', music]
     sfx_i, mus_i = idx, idx + 1; idx += 2
     af = (f"[{sfx_i}:a]aformat=sample_rates={SR}:channel_layouts=stereo,volume=0.9[sx];"
