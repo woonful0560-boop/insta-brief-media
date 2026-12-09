@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lazy Solo-Founder Cheat Sheet — lazyops.ai_</title>
+<meta name="description" content="Free no-code AI automation cheat sheet: the 3-tool stack, the Input → AI Agent → Auto-Publish map, the morning report loop, and copy-paste prompts.">
+<style>
+  :root{--bg:#0B0D10;--card:#161A1F;--line:#2A3038;--fg:#F0F2F5;--dim:#8A939E;--soft:#B9C0C8;--mint:#3DF5A6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+  a{color:var(--mint)}
+  .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+  .top a{text-decoration:none;font-weight:600}
+  .kicker{color:var(--mint);font-weight:700;font-size:13px;letter-spacing:.1em}
+  h1{font-size:36px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:10px 0 12px}
+  h2{font-size:24px;font-weight:800;margin:0 0 12px;letter-spacing:-.01em}
+  h3{font-size:17px;margin:18px 0 6px}
+  p,li{color:var(--soft)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin:22px 0}
+  ol,ul{padding-left:20px}
+  li{margin:6px 0}
+  .flow{display:grid;gap:10px;margin:14px 0}
+  .node{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .node b{color:var(--fg)} .node.hi{border:2px solid var(--mint)} .node.hi b{color:var(--mint)}
+  .arrow{text-align:center;color:var(--mint);font-weight:800}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+  th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);color:var(--soft);vertical-align:top}
+  th{color:var(--fg)}
+  pre{background:#0F1216;border:1px solid var(--line);border-radius:12px;padding:14px;white-space:pre-wrap;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;color:#DDE3EA;position:relative}
+  button.copy{position:absolute;top:8px;right:8px;background:var(--mint);color:var(--bg);border:0;border-radius:8px;font-weight:700;font-size:12px;padding:5px 10px;cursor:pointer}
+  .note{font-size:14px;color:var(--dim)}
+  footer{color:#4A525C;font-size:13px;margin-top:30px}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><a href="index.html">← @lazyops.ai_</a><span class="note">Free · No code</span></div>
+  <div class="kicker">THE LAZY SOLO-FOUNDER CHEAT SHEET</div>
+  <h1>1 person. The output of a small team.</h1>
+  <p>Three tools, one map, a few prompts. Build it once in an evening, then your only job is saying yes or no.</p>
+
+  <section id="map">
+    <h2>1. The map: Input → AI Agent → Auto-Publish</h2>
+    <div class="flow">
+      <div class="node"><b>INPUT</b> · every idea, email and form entry lands in <i>one</i> sheet or database.</div>
+      <div class="arrow">↓</div>
+      <div class="node hi"><b>AI AGENT</b> · a new row triggers an AI model that drafts the work (script, caption, summary, reply) and writes it back to the same row.</div>
+      <div class="arrow">↓</div>
+      <div class="node"><b>AUTO-PUBLISH</b> · rows you mark <code>approved</code> go to your scheduler or inbox, at the best time slot.</div>
+    </div>
+    <p class="note">Rule: if it isn't in the sheet, it doesn't exist. One source of truth kills 80% of copy-paste.</p>
+  </section>
+
+  <section id="stack">
+    <h2>2. The only 3 tools you need</h2>
+    <table>
+      <tr><th>Job</th><th>Pick one</th><th>How to choose</th></tr>
+      <tr><td>Brain</td><td>One AI chat model you already like (Claude, ChatGPT, Gemini)</td><td>Pick one and stop shopping. Switching costs more than any model gap.</td></tr>
+      <tr><td>Glue</td><td><a href="https://zapier.com" rel="nofollow">Zapier</a> · <a href="https://www.make.com" rel="nofollow">Make</a> · <a href="https://n8n.io" rel="nofollow">n8n</a></td><td>Zapier = easiest. Make = visual and usually cheaper at volume. n8n = most control, can self-host.</td></tr>
+      <tr><td>Shipping</td><td>A scheduler (<a href="https://buffer.com" rel="nofollow">Buffer</a>, Publer, Metricool) or your email</td><td>Whatever posts at fixed time slots without you opening an app.</td></tr>
+    </table>
+    <h3>The 14-day rule</h3>
+    <p>Any new tool must save you 1 hour per week within 14 days. If not, cancel. No exceptions for "cool demos."</p>
+  </section>
+
+  <section id="flow">
+    <h2>3. FLOW: the 3-step morning loop</h2>
+    <ol>
+      <li><b>Capture.</b> Route emails (with a label/filter) and form entries into one sheet. Columns: <code>date · source · raw_text · summary · priority · status</code>.</li>
+      <li><b>Think.</b> Glue tool watches for new rows → sends <code>raw_text</code> to the AI with Prompt A below → writes <code>summary</code> and <code>priority</code> back.</li>
+      <li><b>Ship.</b> At 7:30 AM a scheduled run collects today's rows → AI writes the report with Prompt B → it lands in your inbox as a draft. You review, you send.</li>
+    </ol>
+    <p class="note">Setup time: ~30 minutes. Runs every weekday without you.</p>
+  </section>
+
+  <section id="prompts">
+    <h2>4. Prompt pack (copy, paste, done)</h2>
+    <h3>Prompt A: triage a new row</h3>
+<pre>You are my operations assistant. Read the item below.
+Return JSON only: {"summary": "<1 sentence, max 20 words>",
+"priority": "high|medium|low", "next_action": "<verb-first, max 10 words>"}.
+High = money, deadlines, or a client waiting. Low = FYI.
+Item: {{raw_text}}</pre>
+    <h3>Prompt B: the morning report</h3>
+<pre>Write my daily brief from these rows. Format:
+1) 3 bullets: what needs me today (high priority only)
+2) 3 bullets: what changed since yesterday
+3) 1 line: the single most important action
+Plain English, no fluff, under 150 words.
+Rows: {{rows}}</pre>
+    <h3>Prompt C: one idea → one post</h3>
+<pre>Turn this idea into a short-form post for {{platform}}.
+Give me: a hook under 12 words, 5 on-screen lines of max 7 words,
+a caption under 80 words, and 5 niche hashtags.
+Tone: dry, direct, zero hype. Audience: busy professionals.
+Idea: {{idea}}</pre>
+    <h3>Prompt D: inbox reply drafts</h3>
+<pre>Draft a reply to this email in my voice: short, friendly, decisive.
+If it needs info I don't have, write [ASK: ...] instead of guessing.
+Max 90 words. Email: {{email}}</pre>
+  </section>
+
+  <section>
+    <h2>5. Mistakes that cost money</h2>
+    <ul>
+      <li><b>Trigger loops.</b> Never write back to a column that triggers the same flow. Use a separate <code>status</code> column.</li>
+      <li><b>Runaway bills.</b> Set a monthly cap or usage alert on every paid API and automation plan on day one.</li>
+      <li><b>No human gate.</b> Anything public or client-facing passes through an <code>approved</code> column first.</li>
+      <li><b>Too many tools.</b> Every extra tool is another login, bill and failure point. Three is enough.</li>
+    </ul>
+  </section>
+
+  <p>Want more systems like this? Follow <a href="https://www.instagram.com/lazyops.ai_/">@lazyops.ai_</a>. New lazy workflow every week.</p>
+  <footer>Some tool links may be affiliate links. They cost you nothing extra. Not affiliated with any tool named here unless stated.</footer>
+</main>
+<script>
+document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='copy';b.textContent='Copy';
+b.onclick=()=>{navigator.clipboard.writeText(p.innerText.replace(/Copy(ied)?$/,'').trim()).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200)})};p.appendChild(b)});
+</script>
+</body>
+</html>
