@@ -25,8 +25,7 @@ cd "$W"
 for f in $(ls f[0-9][0-9].png); do i=${f:1:2}
   d=3.2; [ $i = 01 ] && d=3.5; [ $i = $LAST ] && d=4.5
   fo=$(python3 -c "print($d-0.3)")
-  fi_=",fade=in:st=0:d=0.3"; [ $i = 01 ] && fi_=""   # first frame must be visible at t=0 (hook rule 2026-12-09)
-  ffmpeg -y -loglevel error -framerate 30 -i f$i.png -vf "format=yuv420p,loop=-1:1,trim=duration=$d,zoompan=z='min(zoom+0.0006,1.04)':d=1:s=1080x1920:fps=30$fi_,fade=out:st=$fo:d=0.3" -c:v libx264 -crf 20 -preset veryfast -pix_fmt yuv420p -r 30 tmp_$i.mp4
+  ffmpeg -y -loglevel error -framerate 30 -i f$i.png -vf "format=yuv420p,loop=-1:1,trim=duration=$d,zoompan=z='min(zoom+0.0006,1.04)':d=1:s=1080x1920:fps=30,fade=in:st=0:d=0.3,fade=out:st=$fo:d=0.3" -c:v libx264 -crf 20 -preset veryfast -pix_fmt yuv420p -r 30 tmp_$i.mp4
   mv tmp_$i.mp4 s$i.mp4
   echo "file 's$i.mp4'" >> list.txt
 done
@@ -34,14 +33,4 @@ ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -c copy v.mp4
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4)
 python3 "$TOOLS/music.py" "$DUR"
 ffmpeg -y -loglevel error -i v.mp4 -i bgm.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -af "loudnorm=I=-18:TP=-2" -shortest "$OUT"
-# 2026-12-09 owner rules: 1-second hook + YouTube CTA in the last 3 s (tools/reel_finish.py).
-# REEL_HOOK = <=3-word hook (default: HEADER), REEL_MARK = circle:X,Y,R | arrow:X,Y (default arrow at the cover headline),
-# REEL_CTA (default YouTube line), REEL_VOICE = narration.wav (optional). Set REEL_FINISH=0 to skip.
-if [ "${REEL_FINISH:-1}" != "0" ]; then
-  HOOK=${REEL_HOOK:-$(echo "$HEADER" | awk '{print $1" "$2" "$3}' | sed 's/ *$//')}
-  VOICE_ARGS=(); [ -n "$REEL_VOICE" ] && VOICE_ARGS=(--voice "$(realpath "$REEL_VOICE")")
-  mv "$OUT" "$W/base.mp4"
-  python3 "$TOOLS/reel_finish.py" --in "$W/base.mp4" --out "$OUT" --hook "$HOOK" --mark "${REEL_MARK:-arrow:620,760}" \
-    --mood news --cta "${REEL_CTA:-Watch the full breakdown on YouTube}" "${VOICE_ARGS[@]}"
-fi
 echo "reel ok: $OUT"
