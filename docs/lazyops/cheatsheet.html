@@ -32,6 +32,14 @@
   button.copy{position:absolute;top:8px;right:8px;background:var(--mint);color:var(--bg);border:0;border-radius:8px;font-weight:700;font-size:12px;padding:5px 10px;cursor:pointer}
   .note{font-size:14px;color:var(--dim)}
   footer{color:#4A525C;font-size:13px;margin-top:30px}
+  .cta{margin-top:18px;padding:16px;border:1px dashed var(--mint);border-radius:14px;background:#0F1216}
+  .cta.hero{border-style:solid;border-width:2px;margin:22px 0 6px}
+  .cta .lbl{color:var(--mint);font-weight:700;font-size:12px;letter-spacing:.1em;margin-bottom:6px}
+  .cta p{margin-bottom:10px}
+  .cta .row{display:flex;flex-wrap:wrap;gap:8px}
+  .cta a.b{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);color:var(--fg)}
+  .cta a.b.p{background:var(--mint);color:var(--bg);border-color:var(--mint)}
+  .cta .aff{font-size:12px;color:var(--dim);margin-top:8px}
 </style>
 </head>
 <body>
@@ -40,6 +48,7 @@
   <div class="kicker">THE LAZY SOLO-FOUNDER CHEAT SHEET</div>
   <h1>1 person. The output of a small team.</h1>
   <p>Three tools, one map, a few prompts. Build it once in an evening, then your only job is saying yes or no.</p>
+<div class="cta hero" id="cta-top"><div class="lbl">START HERE</div><p>You're in the right place if you commented <b>STACK</b>. Skim the map, steal the prompts, and follow for one new time-saving workflow every week.</p><div class="row"><a class="b p" href="https://www.instagram.com/lazyops.ai_/" data-cta="top:follow">Follow @lazyops.ai_ for next week's workflow</a></div></div>
 
   <section id="map">
     <h2>1. The map: Input → AI Agent → Auto-Publish</h2>
@@ -51,6 +60,7 @@
       <div class="node"><b>AUTO-PUBLISH</b> · rows you mark <code>approved</code> go to your scheduler or inbox, at the best time slot.</div>
     </div>
     <p class="note">Rule: if it isn't in the sheet, it doesn't exist. One source of truth kills 80% of copy-paste.</p>
+  <div class="cta" id="cta-map"><div class="lbl">NEXT STEP</div><p>Don't overthink it. Pick a glue tool below and wire up the first step tonight.</p><div class="row"><a class="b" href="https://www.make.com" rel="nofollow" data-cta="map:aff_make">Try Make</a><a class="b" href="https://zapier.com" rel="nofollow" data-cta="map:aff_zapier">Try Zapier</a></div></div>
   </section>
 
   <section id="stack">
@@ -63,16 +73,18 @@
     </table>
     <h3>The 14-day rule</h3>
     <p>Any new tool must save you 1 hour per week within 14 days. If not, cancel. No exceptions for "cool demos."</p>
+  <div class="cta" id="cta-stack"><div class="lbl">PICK YOUR STACK</div><p>Pick one per row, set a spend cap on day one, and give each tool the 14-day rule.</p><div class="row"><a class="b" href="https://www.make.com" rel="nofollow" data-cta="stack:aff_make">Make</a><a class="b" href="https://zapier.com" rel="nofollow" data-cta="stack:aff_zapier">Zapier</a><a class="b" href="https://n8n.io" rel="nofollow" data-cta="stack:aff_n8n">n8n</a><a class="b" href="https://buffer.com" rel="nofollow" data-cta="stack:aff_scheduler">Buffer</a></div></div>
   </section>
 
   <section id="flow">
-    <h2>3. FLOW: the 3-step morning loop</h2>
+    <h2>3. The 3-step morning loop</h2>
     <ol>
       <li><b>Capture.</b> Route emails (with a label/filter) and form entries into one sheet. Columns: <code>date · source · raw_text · summary · priority · status</code>.</li>
       <li><b>Think.</b> Glue tool watches for new rows → sends <code>raw_text</code> to the AI with Prompt A below → writes <code>summary</code> and <code>priority</code> back.</li>
       <li><b>Ship.</b> At 7:30 AM a scheduled run collects today's rows → AI writes the report with Prompt B → it lands in your inbox as a draft. You review, you send.</li>
     </ol>
     <p class="note">Setup time: ~30 minutes. Runs every weekday without you.</p>
+  <div class="cta" id="cta-flow"><div class="lbl">SKIP THE SETUP</div><p>Build it once in your glue tool of choice. Copy Prompts A and B below and you're 80% done.</p><div class="row"><a class="b" href="https://www.make.com" rel="nofollow" data-cta="flow:aff_make">Build it in Make</a><a class="b" href="https://n8n.io" rel="nofollow" data-cta="flow:aff_n8n">Build it in n8n</a></div></div>
   </section>
 
   <section id="prompts">
@@ -100,6 +112,7 @@ Idea: {{idea}}</pre>
 <pre>Draft a reply to this email in my voice: short, friendly, decisive.
 If it needs info I don't have, write [ASK: ...] instead of guessing.
 Max 90 words. Email: {{email}}</pre>
+  <div class="cta" id="cta-prompts"><div class="lbl">MORE PROMPTS</div><p>One new copy-paste prompt + workflow every week on Instagram. Follow so you don't miss it.</p><div class="row"><a class="b p" href="https://www.instagram.com/lazyops.ai_/" data-cta="prompts:follow">Follow @lazyops.ai_ for next week's workflow</a></div></div>
   </section>
 
   <section>
@@ -112,7 +125,7 @@ Max 90 words. Email: {{email}}</pre>
     </ul>
   </section>
 
-  <p>Want more systems like this? Follow <a href="https://www.instagram.com/lazyops.ai_/">@lazyops.ai_</a>. New lazy workflow every week.</p>
+  <p>Want more systems like this? Follow <a href="https://www.instagram.com/lazyops.ai_/">@lazyops.ai_</a> and comment <b>STACK</b> on any post. New lazy workflow every week.</p>
   <footer>Some tool links may be affiliate links. They cost you nothing extra. Not affiliated with any tool named here unless stated.</footer>
 </main>
 <script>

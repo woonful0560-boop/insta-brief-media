@@ -1,4 +1,21 @@
-"""Week 1 content for @lazyops.ai — single source of truth for renders + docs."""
+"""Week content for @lazyops.ai_ (overwritten every week; past weeks are archived in lazyops/<YYYY-MM>-w<N>/).
+
+Schema (render.py / docs.py read this):
+  WEEK       "2026-12-w1"
+  REELS      list of reels      (strategy.FORMAT_MIX: 2 per week from week 2)
+  CAROUSELS  list of carousels  (strategy.FORMAT_MIX: 2 per week from week 2)
+  YOUTUBE    plan dict
+Each item: id, title, slot (strategy.DEFAULT_SLOTS_ET key), caption, hashtags, slot_est.
+Reels: cuts [(text, kind)], kind hook|step|punch|cta|"" ; optional audio_fx (drop_s, [silent cut idx], [accent cut idx]).
+Carousels: slides [{kicker, head, body, kind cover|text|diagram|cta, nodes? [(title, sub)] for diagram}].
+Hooks/CTA: follow strategy.HOOK_BRIEF and use strategy.CAPTION_CTA / ONSCREEN_CTA / CAROUSEL_CTA_BODY.
+
+Week 1 note: media was rendered + scheduled with SYSTEM/FLOW on screen. Captions below
+were switched to the single STACK keyword; on-screen text is left as rendered.
+"""
+from strategy import CAPTION_CTA
+
+WEEK = "2026-12-w1"
 
 REELS = [
     {
@@ -37,8 +54,7 @@ REELS = [
             "2️⃣ The Monday report (raw sheet → summary)\n"
             "3️⃣ 1 long video → 10 posts, auto-queued\n\n"
             "Setup: one weekend. Ongoing work: clicking \"approve.\"\n\n"
-            "💬 Comment SYSTEM and I'll send you the workflow map.\n"
-            "📌 Save this for the weekend you finally build it."
+            "📌 Save this for the weekend you finally build it.\n" + CAPTION_CTA
         ),
         "hashtags": "#aiautomation #solopreneur #nocodetools #workflowautomation #aitools #productivityhacks",
         "audio": {
@@ -53,6 +69,7 @@ REELS = [
             "floating UI cards 'Drafted', 'Tagged', 'Queued', shallow depth of field, cinematic rim light, "
             "minimal, matte black and #3DF5A6 accent, no faces, no logos, ultra clean --ar 9:16 --style raw"
         ),
+        "slot": "reel_a",
         "slot_est": "2026-12-14T19:00:00-05:00",
     },
     {
@@ -91,8 +108,7 @@ REELS = [
             "2️⃣ THINK: an LLM reads new rows, flags what matters\n"
             "3️⃣ SHIP: the report drafts itself before 8 AM. You review + send.\n\n"
             "Glue: Make or n8n. Brain: any LLM you already pay for.\n\n"
-            "📌 Save this and build it Sunday.\n"
-            "💬 Comment FLOW and I'll send the template."
+            "📌 Save this and build it Sunday.\n" + CAPTION_CTA
         ),
         "hashtags": "#excelhacks #aiworkflow #automationtools #n8n #makecom #worksmarter #officehacks",
         "audio": {
@@ -106,6 +122,7 @@ REELS = [
             "animated lines: 'CAPTURE' (envelope + form icons), 'THINK' (chip icon), 'SHIP' (document with checkmark), "
             "mint-green #3DF5A6 and soft white, early-morning 7:58 AM clock in corner, minimalist, vector, no text clutter --ar 9:16"
         ),
+        "slot": "reel_b",
         "slot_est": "2026-12-16T19:00:00-05:00",
     },
     {
@@ -144,8 +161,7 @@ REELS = [
             "2️⃣ ONE automation glue tool: Make, Zapier, or n8n\n"
             "3️⃣ ONE scheduler: batch Sunday, vanish all week\n\n"
             "Rule I use now: if it doesn't save 1 hour/week in the first 14 days, it's canceled.\n\n"
-            "💬 Comment SYSTEM for the full stack + prompt pack (free).\n"
-            "🔗 Or grab it from the link in bio."
+            + CAPTION_CTA
         ),
         "hashtags": "#aitools #saasreview #solofounder #productivitytools #aiproductivity #toolstack",
         "audio": {
@@ -159,6 +175,7 @@ REELS = [
             "'CANCELED' in red, three glowing app tiles kept aside in mint-green #3DF5A6, overhead shot, minimal, "
             "cinematic low-key lighting, no brand logos, no faces --ar 9:16 --style raw"
         ),
+        "slot": "reel_c",
         "slot_est": "2026-12-17T19:00:00-05:00",
     },
 ]
@@ -182,8 +199,7 @@ CAROUSEL = {
         "→ AI AGENT: new row = auto-drafted script, caption, hashtags\n"
         "→ AUTO-PUBLISH: you approve, the scheduler posts\n\n"
         "Setup: ~30 minutes. No code. Your job afterwards: yes / no.\n\n"
-        "📌 Save this so you actually build it tonight.\n"
-        "💬 Comment SYSTEM for the free cheat sheet + prompt pack."
+        "📌 Save this so you actually build it tonight.\n" + CAPTION_CTA
     ),
     "hashtags": "#solofounder #nocode #aiautomation #contentsystem #onepersonbusiness #buildinpublic",
     "visual_prompt": (
@@ -191,8 +207,11 @@ CAROUSEL = {
         "bold geometric sans-serif headline, thin 1px grid lines, three rounded-rectangle nodes connected by arrows "
         "labeled INPUT, AI AGENT, AUTO-PUBLISH, generous negative space, Swiss design, no stock photos --ar 4:5"
     ),
+    "slot": "carousel_a",
     "slot_est": "2026-12-15T08:30:00-05:00",
 }
+
+CAROUSELS = [CAROUSEL]
 
 YOUTUBE = {
     "titles": [
@@ -231,6 +250,6 @@ YOUTUBE = {
         ("~6:00", "Live failure: show a run that errored, then the 1-line fix. Viewers stay to see if it works."),
         ("~8:00", "Bonus tease: 'Stick around. The last 30 seconds is the free template and the one setting that cut my bill in half.'"),
     ],
-    "description_cta": "Free template + prompt pack → [Stan Store/Beacons link]\nTools mentioned (some are affiliate links, they cost you nothing extra) → [links]",
+    "description_cta": "Free cheat sheet (stack + workflows + prompts) → https://woonful0560-boop.github.io/insta-brief-media/lazyops/cheatsheet.html\nTools mentioned (some are affiliate links, they cost you nothing extra) → [links]",
     "slot_est": "2026-12-19T09:00:00-05:00",
 }
