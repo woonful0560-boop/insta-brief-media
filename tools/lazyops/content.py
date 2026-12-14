@@ -6,8 +6,8 @@ REELS = [
         "title": "Reel 1 — The $40 Freelancer Replacement",
         "bpm": 80,
         "cuts": [
-            ("I stopped hiring freelancers.", "hook"),
-            ("$40 workflow. 4 minutes. Done.", "hook"),
+            ("Stop paying freelancers for this.", "hook"),
+            ("~$40/mo workflow. Same 3 tasks.", "hook"),
             ("Not because I'm a genius.", ""),
             ("Because I'm lazy. And cheap.", ""),
             ("Task 1: Inbox triage.", "step"),
@@ -22,7 +22,7 @@ REELS = [
             ("Comment SYSTEM. I'll send it.", "cta"),
         ],
         "voiceover": [
-            "I stopped hiring freelancers for tasks a forty-dollar AI workflow finishes in four minutes.",
+            "Stop paying freelancers for tasks a roughly forty-dollar-a-month AI workflow can handle.",
             "Not because I'm a genius. Because I'm lazy. And cheap.",
             "Task one: inbox triage. AI sorts it, tags it, drafts the replies. I just hit send.",
             "Task two: the Monday report. Raw spreadsheet goes in, a clean summary comes out.",
@@ -32,7 +32,7 @@ REELS = [
         ],
         "caption": (
             "I'm not a genius. I'm lazy, so I built a system.\n\n"
-            "3 tasks I used to pay freelancers for. A ~$40/mo AI workflow runs them now:\n"
+            "3 tasks most people pay freelancers for. A typical ~$40/mo AI workflow can run them:\n"
             "1️⃣ Inbox triage + reply drafts\n"
             "2️⃣ The Monday report (raw sheet → summary)\n"
             "3️⃣ 1 long video → 10 posts, auto-queued\n\n"
@@ -110,13 +110,13 @@ REELS = [
     },
     {
         "id": "reel3_600_lesson",
-        "title": "Reel 3 — The $600 AI Tool Graveyard",
+        "title": "Reel 3 — The 3-Tool AI Stack",
         "bpm": 80,
         "cuts": [
-            ("I wasted $600 on AI tools.", "hook"),
-            ("So you don't have to.", "hook"),
-            ("Canceled almost everything.", ""),
-            ("Kept 3. They print time.", "punch"),
+            ("Paying for 5 AI tools?", "hook"),
+            ("You need 3. Cancel the rest.", "hook"),
+            ("Audit every subscription.", ""),
+            ("Keep 3. They save time.", "punch"),
             ("#1: One solid AI model.", "step"),
             ("Writes, researches, drafts. Pick one.", ""),
             ("#2: An automation glue tool.", "step"),
@@ -129,8 +129,8 @@ REELS = [
             ("Comment SYSTEM. Link in bio.", "cta"),
         ],
         "voiceover": [
-            "I wasted six hundred dollars on hyped AI tools so you don't have to.",
-            "I canceled almost everything. I kept three. They're the only ones that actually print time.",
+            "Paying for five AI tools? You need three. Cancel the rest.",
+            "Audit every subscription. Keep three. They are the ones that actually save time.",
             "Number one: one solid AI model. It writes, researches, drafts. Pick one and stop shopping.",
             "Number two: an automation glue tool. Make, Zapier, or n8n. It moves data so you don't.",
             "Number three: a post scheduler. Batch on Sunday, disappear all week.",
@@ -138,12 +138,12 @@ REELS = [
             "Full stack and my prompts are free. Comment SYSTEM, or grab it from the link in bio.",
         ],
         "caption": (
-            "My AI tool graveyard cost me $600. The survivors fit on one hand. Actually, three fingers.\n\n"
+            "Paying for 5 AI tools? You need 3. Cancel the rest.\n\n"
             "Kept:\n"
             "1️⃣ ONE solid AI model (stop subscribing to 5)\n"
             "2️⃣ ONE automation glue tool: Make, Zapier, or n8n\n"
             "3️⃣ ONE scheduler: batch Sunday, vanish all week\n\n"
-            "Rule I use now: if it doesn't save 1 hour/week in the first 14 days, it's canceled.\n\n"
+            "Rule: if it doesn't save 1 hour/week in the first 14 days, cancel it.\n\n"
             "💬 Comment SYSTEM for the full stack + prompt pack (free).\n"
             "🔗 Or grab it from the link in bio."
         ),

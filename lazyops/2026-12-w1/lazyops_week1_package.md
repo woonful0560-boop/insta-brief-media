@@ -6,14 +6,14 @@ Tone: deadpan US operator. "I'm not a genius. I'm lazy, so I built a system."
 **Slot:** Mon Dec 14, 07:00 PM EST (2026-12-15 09:00 KST) · Buffer → Instagram Reel · file `reels/reel1_freelancer_cut.mp4`
 
 ### Hook (0–3s)
-> I stopped hiring freelancers. $40 workflow. 4 minutes. Done.
+> Stop paying freelancers for this. ~$40/mo workflow. Same 3 tasks.
 
 ### On-screen captions (1.5s per cut)
 
 | # | Time | Caption |
 |---|---|---|
-| 1 | 0.0–1.5s | I stopped hiring freelancers. |
-| 2 | 1.5–3.0s | $40 workflow. 4 minutes. Done. |
+| 1 | 0.0–1.5s | Stop paying freelancers for this. |
+| 2 | 1.5–3.0s | ~$40/mo workflow. Same 3 tasks. |
 | 3 | 3.0–4.5s | Not because I'm a genius. |
 | 4 | 4.5–6.0s | Because I'm lazy. And cheap. |
 | 5 | 6.0–7.5s | Task 1: Inbox triage. |
@@ -28,7 +28,7 @@ Tone: deadpan US operator. "I'm not a genius. I'm lazy, so I built a system."
 | 14 | 19.5–22.0s | Comment SYSTEM. I'll send it. |
 
 ### Voiceover script (optional, for AI voice or face-cam)
-- I stopped hiring freelancers for tasks a forty-dollar AI workflow finishes in four minutes.
+- Stop paying freelancers for tasks a roughly forty-dollar-a-month AI workflow can handle.
 - Not because I'm a genius. Because I'm lazy. And cheap.
 - Task one: inbox triage. AI sorts it, tags it, drafts the replies. I just hit send.
 - Task two: the Monday report. Raw spreadsheet goes in, a clean summary comes out.
@@ -46,7 +46,7 @@ Tone: deadpan US operator. "I'm not a genius. I'm lazy, so I built a system."
 ```
 I'm not a genius. I'm lazy, so I built a system.
 
-3 tasks I used to pay freelancers for. A ~$40/mo AI workflow runs them now:
+3 tasks most people pay freelancers for. A typical ~$40/mo AI workflow can run them:
 1️⃣ Inbox triage + reply drafts
 2️⃣ The Monday report (raw sheet → summary)
 3️⃣ 1 long video → 10 posts, auto-queued
@@ -126,20 +126,20 @@ Glue: Make or n8n. Brain: any LLM you already pay for.
 Vertical 9:16 flat isometric infographic, dark charcoal background, three glowing nodes connected by animated lines: 'CAPTURE' (envelope + form icons), 'THINK' (chip icon), 'SHIP' (document with checkmark), mint-green #3DF5A6 and soft white, early-morning 7:58 AM clock in corner, minimalist, vector, no text clutter --ar 9:16
 ```
 
-## Reel 3 — The $600 AI Tool Graveyard
+## Reel 3 — The 3-Tool AI Stack
 **Slot:** Thu Dec 17, 07:00 PM EST (2026-12-18 09:00 KST) · Buffer → Instagram Reel · file `reels/reel3_600_lesson.mp4`
 
 ### Hook (0–3s)
-> I wasted $600 on AI tools. So you don't have to.
+> Paying for 5 AI tools? You need 3. Cancel the rest.
 
 ### On-screen captions (1.5s per cut)
 
 | # | Time | Caption |
 |---|---|---|
-| 1 | 0.0–1.5s | I wasted $600 on AI tools. |
-| 2 | 1.5–3.0s | So you don't have to. |
-| 3 | 3.0–4.5s | Canceled almost everything. |
-| 4 | 4.5–6.0s | Kept 3. They print time. |
+| 1 | 0.0–1.5s | Paying for 5 AI tools? |
+| 2 | 1.5–3.0s | You need 3. Cancel the rest. |
+| 3 | 3.0–4.5s | Audit every subscription. |
+| 4 | 4.5–6.0s | Keep 3. They save time. |
 | 5 | 6.0–7.5s | #1: One solid AI model. |
 | 6 | 7.5–9.0s | Writes, researches, drafts. Pick one. |
 | 7 | 9.0–10.5s | #2: An automation glue tool. |
@@ -152,8 +152,8 @@ Vertical 9:16 flat isometric infographic, dark charcoal background, three glowin
 | 14 | 19.5–22.0s | Comment SYSTEM. Link in bio. |
 
 ### Voiceover script (optional, for AI voice or face-cam)
-- I wasted six hundred dollars on hyped AI tools so you don't have to.
-- I canceled almost everything. I kept three. They're the only ones that actually print time.
+- Paying for five AI tools? You need three. Cancel the rest.
+- Audit every subscription. Keep three. They are the ones that actually save time.
 - Number one: one solid AI model. It writes, researches, drafts. Pick one and stop shopping.
 - Number two: an automation glue tool. Make, Zapier, or n8n. It moves data so you don't.
 - Number three: a post scheduler. Batch on Sunday, disappear all week.
@@ -168,14 +168,14 @@ Vertical 9:16 flat isometric infographic, dark charcoal background, three glowin
 
 ### Caption
 ```
-My AI tool graveyard cost me $600. The survivors fit on one hand. Actually, three fingers.
+Paying for 5 AI tools? You need 3. Cancel the rest.
 
 Kept:
 1️⃣ ONE solid AI model (stop subscribing to 5)
 2️⃣ ONE automation glue tool: Make, Zapier, or n8n
 3️⃣ ONE scheduler: batch Sunday, vanish all week
 
-Rule I use now: if it doesn't save 1 hour/week in the first 14 days, it's canceled.
+Rule: if it doesn't save 1 hour/week in the first 14 days, cancel it.
 
 💬 Comment SYSTEM for the full stack + prompt pack (free).
 🔗 Or grab it from the link in bio.
