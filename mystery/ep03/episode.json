@@ -1,0 +1,16 @@
+{"title": "The Last Bus", "format": "one-shot", "part": 1, "cover": "t01",
+ "question": "A OR B?",
+ "A": "Get in the car", "B": "Wait for the bus",
+ "scenes": [
+  {"img": "t01", "caption": "\"Get in. The bus isn't coming tonight.\"", "dur": 3.5},
+  {"img": "t02", "caption": "11:52 PM. Last bus home. Empty street.", "dur": 3.5},
+  {"img": "t03", "caption": "A car rolled up. No plates. Engine running.", "dur": 3.5},
+  {"img": "t04", "caption": "\"Line's closed tonight,\" he said. \"I'll drive you.\"", "dur": 3.5},
+  {"img": "t05", "caption": "A woman under the streetlight shook her head.", "dur": 3.5},
+  {"img": "t06", "caption": "He kept glancing back down the dark road.", "dur": 3.5},
+  {"img": "t07", "caption": "\"Last chance.\" He opened the back door.", "dur": 3.5}
+ ],
+ "dilemma_img": "t06", "dilemma_dur": 3.5,
+ "reveal": {"img": "t06", "answer": "B", "circle": [616, 655, 120], "dur": 5.5,
+            "why": "Headlights in the fog behind him. The bus was coming."}
+}

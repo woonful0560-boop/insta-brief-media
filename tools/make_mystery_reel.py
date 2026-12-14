@@ -53,7 +53,8 @@ def wrap(s, n): return textwrap.wrap(s, n) or ['']
 
 scenes = cfg['scenes']; n = len(scenes)
 title = cfg['title'].upper(); part = cfg.get('part', 1)
-label = f'PART {part} · {title}'
+ONESHOT = cfg.get('format') == 'one-shot' or 'reveal' in cfg
+label = f'SPOT THE CLUE · {title}' if ONESHOT else f'PART {part} · {title}'
 A, B = cfg['A'], cfg['B']
 
 # ---------- carousel (1080x1350) ----------
@@ -63,7 +64,7 @@ cov = panel(cfg.get('cover', scenes[0]['img'])).copy()
 c = Image.new('RGB', (1080, 1350), BG); shade(cov, 760, 1341, top=False); c.paste(cov, (0, 0)); d = ImageDraw.Draw(c)
 d.text((540, 960), 'CHOOSE YOUR ANSWER', font=F('Poppins-Bold.ttf', 40), fill=AMBER, anchor='mm', stroke_width=3, stroke_fill=(0, 0, 0))
 text_block(d, wrap(title, 16), ImageFont.truetype(ANTON, 120), 540, 1010, WHITE, gap=6, stroke=5)
-d.text((540, 1290), f'PART {part}  ·  SWIPE FOR THE STORY', font=F('Poppins-Medium.ttf', 34), fill=(210, 210, 210), anchor='mm')
+d.text((540, 1290), 'SPOT THE CLUE  ·  SWIPE' if ONESHOT else f'PART {part}  ·  SWIPE FOR THE STORY', font=F('Poppins-Medium.ttf', 34), fill=(210, 210, 210), anchor='mm')
 slides.append(c)
 cap_font = F('Poppins-Bold.ttf', 58)
 for i, s in enumerate(scenes):
@@ -79,30 +80,41 @@ for k, (lab, txt, col, y) in enumerate([('A', A, AMBER, 470), ('B', B, TEAL, 800
     d.text((170, y + 135), lab, font=ImageFont.truetype(ANTON, 150), fill=col, anchor='mm')
     text_block(d, wrap(txt, 22), F('Poppins-Bold.ttf', 50), 600, y + 135 - (len(wrap(txt, 22)) * 62) // 2, WHITE, stroke=0)
 d.text((540, 1170), 'Comment A or B', font=F('Poppins-Bold.ttf', 52), fill=WHITE, anchor='mm')
-d.text((540, 1250), f'Follow for Part {part + 1}', font=F('Poppins-Medium.ttf', 40), fill=AMBER, anchor='mm')
+d.text((540, 1250), 'Answer in the reel' if ONESHOT else f'Follow for Part {part + 1}', font=F('Poppins-Medium.ttf', 40), fill=AMBER, anchor='mm')
 slides.append(c)
 for i, s in enumerate(slides, 1): s.save(f'{ep}/slide{i:02d}.png')
 
 # ---------- reel frames (1080x1920) ----------
 W = tempfile.mkdtemp()
-def frame(im, caption, final=False):
+def frame(im, caption, final=False, reveal=None):
     c = Image.new('RGB', (1080, 1920), BG); im = im.copy()
     shade(im, 900, 1341, top=False); c.paste(im, (0, 300)); d = ImageDraw.Draw(c)
     d.text((540, 215), label, font=F('Poppins-Bold.ttf', 36), fill=AMBER, anchor='mm')
+    if reveal:  # one-shot reveal card: circled clue + answer + why (kept above y 1500, the CTA bar zone)
+        x, y, r = reveal['circle']; y += 300
+        for k in range(14): d.ellipse((x - r - k, y - r - k, x + r + k, y + r + k), outline=(229, 20, 20))
+        ans = reveal['answer']; col = AMBER if ans == 'A' else TEAL
+        d.text((540, 1150), f'ANSWER: {ans}', font=ImageFont.truetype(ANTON, 120), fill=col, anchor='mt', stroke_width=6, stroke_fill=(0, 0, 0))
+        text_block(d, wrap(reveal['why'], 28), F('Poppins-Bold.ttf', 54), 540, 1300, WHITE, gap=8)
+        return c
     if final:
         y = 1220
         for lab, txt, col in [('A', A, AMBER), ('B', B, TEAL)]:
             d.text((540, y), f'{lab}: {txt}', font=F('Poppins-Bold.ttf', 54), fill=col, anchor='mt', stroke_width=4, stroke_fill=(0, 0, 0)); y += 80
-        d.text((540, y + 20), 'Comment A or B', font=ImageFont.truetype(ANTON, 96), fill=WHITE, anchor='mt', stroke_width=5, stroke_fill=(0, 0, 0))
+        d.text((540, y + 20), 'Decide before the reveal' if ONESHOT else 'Comment A or B', font=ImageFont.truetype(ANTON, 78 if ONESHOT else 96), fill=WHITE, anchor='mt', stroke_width=5, stroke_fill=(0, 0, 0))
     else:
         ls = wrap(caption, 22); text_block(d, ls, F('Poppins-Bold.ttf', 66), 540, 1440 - len(ls) * 39, WHITE)
     return c
 plan = []
 for i, s in enumerate(scenes):
     last = i == n - 1
-    frame(panel(s['img']), s['caption'], final=False).save(f'{W}/f{i:02d}.png'); plan.append((f'f{i:02d}.png', 3.0))
-    if last:
+    frame(panel(s['img']), s['caption'], final=False).save(f'{W}/f{i:02d}.png'); plan.append((f'f{i:02d}.png', s.get('dur', 3.0)))
+    if last and not ONESHOT:
         frame(panel(s['img']), '', final=True).save(f'{W}/fz.png'); plan.append(('fz.png', 4.0))
+if ONESHOT:  # dilemma card on the clue image, then the reveal card (last scene of the reel)
+    rv = cfg['reveal']; dimg = cfg.get('dilemma_img', rv['img'])
+    frame(panel(dimg), '', final=True).save(f'{W}/fy.png'); plan.append(('fy.png', cfg.get('dilemma_dur', 3.0)))
+    frame(panel(rv['img']), '', reveal=rv).save(f'{W}/fz.png'); plan.append(('fz.png', rv.get('dur', 4.0)))
 os.chdir(W); lst = open('list.txt', 'w')
 for k, (f, dur) in enumerate(plan):
     fade_in = 0 if k == 0 else 0.15  # first frame visible at t=0
