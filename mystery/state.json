@@ -1,7 +1,7 @@
 {
   "series": "CHOOSE-YOUR-ANSWER MYSTERY",
   "bible": "mystery/bible.md",
-  "next_episode": 3,
+  "next_episode": 4,
   "buffer": {
     "org": "6b102c822fc67e30bc031d2a",
     "channel": "6b116fb48541f09ecb2fdccb"
@@ -130,10 +130,34 @@
       "credits_used": 96,
       "status": "built",
       "scheduled_for": "2026-12-09 21:07 KST reel, 21:17 KST carousel"
+    },
+    "3": {
+      "title": "THE LAST BUS",
+      "format": "one-shot",
+      "premise": "11:58 PM, empty bus stop; a car with no plates stops and the driver says the line is closed and offers a ride; a woman under the streetlight shakes her head; he keeps glancing back down the road.",
+      "options": {
+        "A": "Get in the car",
+        "B": "Wait for the bus"
+      },
+      "answer": "B",
+      "clue": "Two bus headlights + destination light in the fog far behind his car (scene 6)",
+      "hook_text": "SPOT THE LIE",
+      "hook_mark": "circle:370,960,290 (driver)",
+      "reveal_circle": "panel 616,655 r120 (frame y+300)",
+      "status": "posted",
+      "posted_at": "2026-12-14T00:43:31Z",
+      "image_path": "B-lowpoly",
+      "buffer_post_id": "6b1f3b7a5f81751efe3c18e7",
+      "credits_used": 0,
+      "tts": false,
+      "shorts_path": "mystery/ep03/shorts/",
+      "built_commit": "e95527a98beaeef31bf18dcbb895c4899bfa9d07",
+      "instagram_url": "https://www.instagram.com/reel/Dg6MUW0B1ve/"
     }
   },
   "used_premises": [
     "two building managers at the door",
-    "elevator stops at a floor that doesn't exist"
+    "elevator stops at a floor that doesn't exist",
+    "stranger's car vs the last bus (bus headlights in the fog)"
   ]
 }
