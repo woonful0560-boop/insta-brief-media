@@ -2,7 +2,9 @@ import os, sys, subprocess, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(__file__))
-from content import REELS, CAROUSEL
+import content
+REELS = content.REELS
+CAROUSELS = getattr(content, "CAROUSELS", None) or [content.CAROUSEL]
 
 OUT = sys.argv[1]
 F = "/usr/share/fonts/opentype/inter/Inter-{}.otf"
@@ -33,7 +35,7 @@ def block(d, lines, f, x, y, fill, gap=1.15, center_w=None):
 
 # ---------- Reels ----------
 SR = 44100
-AUDIO = {  # drop time, silent cut indexes, accent cut indexes
+AUDIO = {  # legacy week-1 ids; new reels set reel["audio_fx"] or get the default below
     "reel1_freelancer_cut": (3.0, [11], [4, 7, 9]),
     "reel2_spreadsheet_loop": (3.0, [10], [3, 5, 7]),
     "reel3_600_lesson": (4.5, [2, 11], [4, 6, 9]),
@@ -125,7 +127,10 @@ def render_reel(reel):
     with open(f"{d}/list.txt", "w") as fh:
         for i, du in enumerate(durs): fh.write(f"file 'f{i:02d}.png'\nduration {du}\n")
         fh.write(f"file 'f{len(cuts)-1:02d}.png'\n")
-    drop, sil, acc = AUDIO[reel["id"]]
+    fx = reel.get("audio_fx") or AUDIO.get(reel["id"])
+    if fx is None:  # default: drop after the 2 hook cuts, accent every step cut
+        fx = (3.0, [i for i, (_, k) in enumerate(cuts) if k == "punch"][:1], [i for i, (_, k) in enumerate(cuts) if k == "step"])
+    drop, sil, acc = fx
     a = beat(total, reel["bpm"], drop, [(c * 1.5, c * 1.5 + 1.0) for c in sil], acc, hash(reel["id"]) % 1000)
     with wave.open(f"{d}/beat.wav", "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(a.tobytes())
@@ -148,13 +153,13 @@ def slide(s, i, n, path):
     y = block(d, wrap(d, s["head"], fh, W - 160), fh, 80, 330, FG, 1.12)
     if s["kind"] == "diagram":
         y += 60
-        nodes = [("INPUT", "ideas, emails, forms"), ("AI AGENT", "drafts script + caption"), ("AUTO-PUBLISH", "scheduler posts it")]
+        nodes = s.get("nodes") or [("INPUT", "ideas, emails, forms"), ("AI AGENT", "drafts script + caption"), ("AUTO-PUBLISH", "scheduler posts it")]
         for k, (a, b) in enumerate(nodes):
             top = y + k * 230
             d.rounded_rectangle([80, top, W - 80, top + 150], 28, fill=CARD, outline=MINT if k == 1 else (45, 52, 60), width=4)
             d.text((130, top + 28), a, font=font("ExtraBold", 54), fill=MINT if k == 1 else FG)
             d.text((130, top + 95), b, font=font("Medium", 34), fill=DIM)
-            if k < 2:
+            if k < len(nodes) - 1:
                 cx = W // 2; d.line([(cx, top + 150), (cx, top + 222)], fill=MINT, width=5)
                 d.polygon([(cx - 16, top + 205), (cx + 16, top + 205), (cx, top + 228)], fill=MINT)
     elif s["body"]:
@@ -174,7 +179,10 @@ def slide(s, i, n, path):
     im.save(path)
 
 if __name__ == "__main__":
-    cdir = os.path.join(OUT, "carousel"); os.makedirs(cdir, exist_ok=True)
-    n = len(CAROUSEL["slides"])
-    for i, s in enumerate(CAROUSEL["slides"]): slide(s, i, n, f"{cdir}/slide_{i+1:02d}.png")
+    for c in CAROUSELS:
+        # 1 carousel → carousel/slide_XX.png (legacy); 2+ → carousel/<id>/slide_XX.png
+        cdir = os.path.join(OUT, "carousel") if len(CAROUSELS) == 1 else os.path.join(OUT, "carousel", c["id"])
+        os.makedirs(cdir, exist_ok=True)
+        n = len(c["slides"])
+        for i, s in enumerate(c["slides"]): slide(s, i, n, f"{cdir}/slide_{i+1:02d}.png")
     for r in REELS: render_reel(r)
