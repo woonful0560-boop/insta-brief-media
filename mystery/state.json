@@ -1,163 +1,189 @@
 {
-  "series": "CHOOSE-YOUR-ANSWER MYSTERY",
-  "bible": "mystery/bible.md",
-  "next_episode": 4,
-  "buffer": {
-    "org": "6b102c822fc67e30bc031d2a",
-    "channel": "6b116fb48541f09ecb2fdccb"
-  },
-  "openart": {
-    "projectId": "PgTQH4L7MQtOosdyfze3",
-    "folderId": null,
-    "model": "gpt-image-2-5-flare",
-    "mode": "image2image",
-    "aspectRatio": "4:5",
-    "resolutionTier": "2k",
-    "quality": "medium",
-    "credits_per_image": 12,
-    "style_reference": "resource:f2qjwGBOnXlfrQuZHsEu",
-    "style_reference_thumb": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-1_1796709396304_85456614.webp",
-    "style_reference_reviewed": true,
-    "why": "Cheapest model with native 4:5 (12 cr i2i / 10 cr t2i at 2k medium), strong prompt adherence and reliable 'no text' compliance; Seedream 5.5 is cheaper but has no 4:5."
-  },
-  "episodes": {
-    "1": {
-      "title": "THE SECOND MANAGER",
-      "part": 1,
-      "premise": "2:13 AM, two people in identical grey jackets both claim to be the building manager; the man says gas leak, open up; the woman says don't; his jacket is soaked though it hasn't rained; both have a key.",
-      "options": {
-        "A": "Trust the man with the keys (open the door)",
-        "B": "Trust the woman with the clipboard"
-      },
-      "planned_reveal": "B. The woman is the real manager; the man is the previous tenant who kept a copied key and has been sleeping in the flooded basement storage (wet jacket). Episode 2 reveals this and opens the elevator 'floor that doesn't exist' dilemma.",
-      "hook": "2:13 AM. Two building managers at my door.",
-      "status": "posted (reel 2026-12-08 15:39 KST); carousel slot replaced by ep2",
-      "reviewed": true,
-      "images": [
-        {
-          "key": "title",
-          "resource_id": "yLYeyw0zW0rTqRPMS2HL",
-          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709448251_cf596636.webp",
-          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709448073_c601200e.png",
-          "caption": "THE SECOND MANAGER"
-        },
-        {
-          "key": "s1",
-          "resource_id": "ivWd0X2gL2EuZfasB3YH",
-          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709449794_2bea99aa.webp",
-          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709449630_d721e3bb.png",
-          "caption": "2:13 AM. Two building managers at my door."
-        },
-        {
-          "key": "s2",
-          "resource_id": "c6OReF8wkvoB2xNX00wt",
-          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709452885_a3a62d25.webp",
-          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709452673_60495f2e.png",
-          "caption": "One knock woke me. Then a second one."
-        },
-        {
-          "key": "s3",
-          "resource_id": "C1ljNPjCJUlb6MGLckmz",
-          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709456551_a3137d27.webp",
-          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709456342_86caeaf2.png",
-          "caption": "He said: \"Gas leak. Open up. Now.\""
-        },
-        {
-          "key": "s4",
-          "resource_id": "RE4IMTacq2yRGjznGB7C",
-          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709559241_63d2bd1e.webp",
-          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709559029_48431cc4.png",
-          "caption": "She said: \"Don't. I'm the real manager.\""
-        },
-        {
-          "key": "s5",
-          "resource_id": "1tTivHJFktyWW5afn2hI",
-          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709563584_e0c34aab.webp",
-          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709563393_506b6c71.png",
-          "caption": "His jacket was soaked. No rain all week."
-        },
-        {
-          "key": "s6",
-          "resource_id": "GlNDHV28HFnGfdvTOehU",
-          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709560742_be5e24af.webp",
-          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709560310_184a0e83.png",
-          "caption": "Then I heard it. Both had a key."
-        },
-        {
-          "key": "s7",
-          "resource_id": "VMSyVDy5PanwhQU4KbrC",
-          "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709564377_dd678238.webp",
-          "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709564161_26d82952.png",
-          "caption": "A: the man with keys. B: the woman. Who?"
-        }
-      ],
-      "credits_used": 106,
-      "blocked_log": [
-        "2026-12-08 manual run: still no mcp__remote-browser__* tools; review/capture blocked again, nothing posted, no credits spent.",
-        "2026-12-08 scheduled run (~15:19 UTC): allowlist not in effect (cdn.openart.ai + images.weserv.nl -> proxy 403), no browser tools; nothing posted, no credits spent.",
-        "2026-12-08 owner manual run: still proxy 403 'no rule or network setting allows this host' for cdn.openart.ai and images.weserv.nl; no browser tools; nothing posted, 0 credits.",
-        "2026-12-08 15:30 KST owner chat: captured via cloud browser, built with tools/make_mystery_reel.py, scheduled on Buffer."
-      ],
-      "scheduled_for": "2026-12-08T12:07:00Z (reel), 12:17Z (carousel)",
-      "buffer_post_ids": {
-        "reel": "6b17a306ee2d0d488219548a",
-        "carousel": "6b17a311ee2d0d488219587f"
-      },
-      "built_commit": "710ea50ef4cbab20626d25259f9ae466c718fefb",
-      "posted_at": "2026-12-08T12:07:00Z",
-      "image_path": "A-openart"
+ "series": "CHOOSE-YOUR-ANSWER MYSTERY",
+ "bible": "mystery/bible.md",
+ "next_episode": 5,
+ "buffer": {
+  "org": "6b102c822fc67e30bc031d2a",
+  "channel": "6b116fb48541f09ecb2fdccb"
+ },
+ "openart": {
+  "projectId": "PgTQH4L7MQtOosdyfze3",
+  "folderId": null,
+  "model": "gpt-image-2-5-flare",
+  "mode": "image2image",
+  "aspectRatio": "4:5",
+  "resolutionTier": "2k",
+  "quality": "medium",
+  "credits_per_image": 12,
+  "style_reference": "resource:f2qjwGBOnXlfrQuZHsEu",
+  "style_reference_thumb": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-1_1796709396304_85456614.webp",
+  "style_reference_reviewed": true,
+  "why": "Cheapest model with native 4:5 (12 cr i2i / 10 cr t2i at 2k medium), strong prompt adherence and reliable 'no text' compliance; Seedream 5.5 is cheaper but has no 4:5."
+ },
+ "episodes": {
+  "1": {
+   "title": "THE SECOND MANAGER",
+   "part": 1,
+   "premise": "2:13 AM, two people in identical grey jackets both claim to be the building manager; the man says gas leak, open up; the woman says don't; his jacket is soaked though it hasn't rained; both have a key.",
+   "options": {
+    "A": "Trust the man with the keys (open the door)",
+    "B": "Trust the woman with the clipboard"
+   },
+   "planned_reveal": "B. The woman is the real manager; the man is the previous tenant who kept a copied key and has been sleeping in the flooded basement storage (wet jacket). Episode 2 reveals this and opens the elevator 'floor that doesn't exist' dilemma.",
+   "hook": "2:13 AM. Two building managers at my door.",
+   "status": "posted (reel 2026-12-08 15:39 KST); carousel slot replaced by ep2",
+   "reviewed": true,
+   "images": [
+    {
+     "key": "title",
+     "resource_id": "yLYeyw0zW0rTqRPMS2HL",
+     "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709448251_cf596636.webp",
+     "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709448073_c601200e.png",
+     "caption": "THE SECOND MANAGER"
     },
-    "2": {
-      "title": "THE SECOND MANAGER — PART 2",
-      "part": 2,
-      "reveal": "B. The woman is the real manager; the man is the old tenant with a copied key who slept in the flooded basement (wet jacket).",
-      "options": {
-        "A": "Step out",
-        "B": "Hit the alarm"
-      },
-      "premise": "Elevator stops at a floor that doesn't exist; a calm voice: 'Step out. You're expected.'",
-      "planned_reveal": "to be decided in ep3 (bible idea: elevator floor)",
-      "openart_resources": [
-        "co8CV84tyZr3S3cbRV7m",
-        "fm71TM9DONyjYDPtKQi6",
-        "LAWWcp0FQG0qnvXJ6B4p",
-        "zjKNOQNuzD36DjmEM3FR",
-        "Vhm4IADxl7NN9mIPZQeA",
-        "NT2JCWrQ6Rys4I0mBM23",
-        "8oH6AUPboIMboE2eoa1K",
-        "8ZmWb7b9fCIJ83HnyrwJ"
-      ],
-      "credits_used": 96,
-      "status": "built",
-      "scheduled_for": "2026-12-09 21:07 KST reel, 21:17 KST carousel"
+    {
+     "key": "s1",
+     "resource_id": "ivWd0X2gL2EuZfasB3YH",
+     "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709449794_2bea99aa.webp",
+     "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709449630_d721e3bb.png",
+     "caption": "2:13 AM. Two building managers at my door."
     },
-    "3": {
-      "title": "THE LAST BUS",
-      "format": "one-shot",
-      "premise": "11:58 PM, empty bus stop; a car with no plates stops and the driver says the line is closed and offers a ride; a woman under the streetlight shakes her head; he keeps glancing back down the road.",
-      "options": {
-        "A": "Get in the car",
-        "B": "Wait for the bus"
-      },
-      "answer": "B",
-      "clue": "Two bus headlights + destination light in the fog far behind his car (scene 6)",
-      "hook_text": "SPOT THE LIE",
-      "hook_mark": "circle:370,960,290 (driver)",
-      "reveal_circle": "panel 616,655 r120 (frame y+300)",
-      "status": "posted",
-      "posted_at": "2026-12-14T00:43:31Z",
-      "image_path": "B-lowpoly",
-      "buffer_post_id": "6b1f3b7a5f81751efe3c18e7",
-      "credits_used": 0,
-      "tts": false,
-      "shorts_path": "mystery/ep03/shorts/",
-      "built_commit": "e95527a98beaeef31bf18dcbb895c4899bfa9d07",
-      "instagram_url": "https://www.instagram.com/reel/Dg6MUW0B1ve/"
+    {
+     "key": "s2",
+     "resource_id": "c6OReF8wkvoB2xNX00wt",
+     "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709452885_a3a62d25.webp",
+     "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709452673_60495f2e.png",
+     "caption": "One knock woke me. Then a second one."
+    },
+    {
+     "key": "s3",
+     "resource_id": "C1ljNPjCJUlb6MGLckmz",
+     "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709456551_a3137d27.webp",
+     "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709456342_86caeaf2.png",
+     "caption": "He said: \"Gas leak. Open up. Now.\""
+    },
+    {
+     "key": "s4",
+     "resource_id": "RE4IMTacq2yRGjznGB7C",
+     "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709559241_63d2bd1e.webp",
+     "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709559029_48431cc4.png",
+     "caption": "She said: \"Don't. I'm the real manager.\""
+    },
+    {
+     "key": "s5",
+     "resource_id": "1tTivHJFktyWW5afn2hI",
+     "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709563584_e0c34aab.webp",
+     "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709563393_506b6c71.png",
+     "caption": "His jacket was soaked. No rain all week."
+    },
+    {
+     "key": "s6",
+     "resource_id": "GlNDHV28HFnGfdvTOehU",
+     "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709560742_be5e24af.webp",
+     "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709560310_184a0e83.png",
+     "caption": "Then I heard it. Both had a key."
+    },
+    {
+     "key": "s7",
+     "resource_id": "VMSyVDy5PanwhQU4KbrC",
+     "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709564377_dd678238.webp",
+     "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/p2utxQQ4uYdpSVDsMp07/gpt-image-2.5-flare-edit-1_1796709564161_26d82952.png",
+     "caption": "A: the man with keys. B: the woman. Who?"
     }
+   ],
+   "credits_used": 106,
+   "blocked_log": [
+    "2026-12-08 manual run: still no mcp__remote-browser__* tools; review/capture blocked again, nothing posted, no credits spent.",
+    "2026-12-08 scheduled run (~15:19 UTC): allowlist not in effect (cdn.openart.ai + images.weserv.nl -> proxy 403), no browser tools; nothing posted, no credits spent.",
+    "2026-12-08 owner manual run: still proxy 403 'no rule or network setting allows this host' for cdn.openart.ai and images.weserv.nl; no browser tools; nothing posted, 0 credits.",
+    "2026-12-08 15:30 KST owner chat: captured via cloud browser, built with tools/make_mystery_reel.py, scheduled on Buffer."
+   ],
+   "scheduled_for": "2026-12-08T12:07:00Z (reel), 12:17Z (carousel)",
+   "buffer_post_ids": {
+    "reel": "6b17a306ee2d0d488219548a",
+    "carousel": "6b17a311ee2d0d488219587f"
+   },
+   "built_commit": "710ea50ef4cbab20626d25259f9ae466c718fefb",
+   "posted_at": "2026-12-08T12:07:00Z",
+   "image_path": "A-openart"
   },
-  "used_premises": [
-    "two building managers at the door",
-    "elevator stops at a floor that doesn't exist",
-    "stranger's car vs the last bus (bus headlights in the fog)"
-  ]
+  "2": {
+   "title": "THE SECOND MANAGER — PART 2",
+   "part": 2,
+   "reveal": "B. The woman is the real manager; the man is the old tenant with a copied key who slept in the flooded basement (wet jacket).",
+   "options": {
+    "A": "Step out",
+    "B": "Hit the alarm"
+   },
+   "premise": "Elevator stops at a floor that doesn't exist; a calm voice: 'Step out. You're expected.'",
+   "planned_reveal": "to be decided in ep3 (bible idea: elevator floor)",
+   "openart_resources": [
+    "co8CV84tyZr3S3cbRV7m",
+    "fm71TM9DONyjYDPtKQi6",
+    "LAWWcp0FQG0qnvXJ6B4p",
+    "zjKNOQNuzD36DjmEM3FR",
+    "Vhm4IADxl7NN9mIPZQeA",
+    "NT2JCWrQ6Rys4I0mBM23",
+    "8oH6AUPboIMboE2eoa1K",
+    "8ZmWb7b9fCIJ83HnyrwJ"
+   ],
+   "credits_used": 96,
+   "status": "built",
+   "scheduled_for": "2026-12-09 21:07 KST reel, 21:17 KST carousel"
+  },
+  "3": {
+   "title": "THE LAST BUS",
+   "format": "one-shot",
+   "premise": "11:58 PM, empty bus stop; a car with no plates stops and the driver says the line is closed and offers a ride; a woman under the streetlight shakes her head; he keeps glancing back down the road.",
+   "options": {
+    "A": "Get in the car",
+    "B": "Wait for the bus"
+   },
+   "answer": "B",
+   "clue": "Two bus headlights + destination light in the fog far behind his car (scene 6)",
+   "hook_text": "SPOT THE LIE",
+   "hook_mark": "circle:370,960,290 (driver)",
+   "reveal_circle": "panel 616,655 r120 (frame y+300)",
+   "status": "posted",
+   "posted_at": "2026-12-14T00:43:31Z",
+   "image_path": "B-lowpoly",
+   "buffer_post_id": "6b1f3b7a5f81751efe3c18e7",
+   "credits_used": 0,
+   "tts": false,
+   "shorts_path": "mystery/ep03/shorts/",
+   "built_commit": "e95527a98beaeef31bf18dcbb895c4899bfa9d07",
+   "instagram_url": "https://www.instagram.com/reel/Dg6MUW0B1ve/"
+  },
+  "4": {
+   "title": "THE VOICE INSIDE",
+   "format": "one-shot",
+   "premise": "1:12 AM, traveling alone; your hotel room light is on though you switched it off; a 'housekeeping' voice from deep inside says come in.",
+   "options": {
+    "A": "Go in",
+    "B": "Walk away, call the front desk"
+   },
+   "answer": "B",
+   "clue": "Light under the door is broken by two feet: someone stands right behind the door while the voice is far inside (scene 6)",
+   "hook_text": "SPOT THE TRAP",
+   "hook_mark": "circle:575,1205,160 (door gap)",
+   "reveal_circle": "panel 540,770 r290",
+   "status": "posted",
+   "posted_at": "2026-12-16T00:46:00Z",
+   "scheduled_for": "2026-12-16T09:46:00+09:00",
+   "image_path": "B-lowpoly",
+   "metricool_id": 470406942,
+   "metricool_uuid": "-417079845760252532",
+   "credits_used": 0,
+   "tts": false,
+   "shorts_path": "mystery/ep04/shorts/",
+   "built_commit": "d3176f02e77628dc9592c5d73409730e5630b0e8",
+   "instagram_url": "https://www.instagram.com/reel/Dg_WaGDtTZF/"
+  }
+ },
+ "used_premises": [
+  "two building managers at the door",
+  "elevator stops at a floor that doesn't exist",
+  "stranger's car vs the last bus (bus headlights in the fog)",
+  "hotel room voice says come in (feet shadows under the door)"
+ ]
 }
