@@ -1,0 +1,11 @@
+{
+  "file": "shorts_tiktok.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "duration_s": 33.5,
+  "video": "H.264 yuv420p",
+  "audio": "AAC 44.1k stereo",
+  "youtube_shorts_ok": true,
+  "tiktok_ok": true,
+  "note": "Upload manually (no YouTube/TikTok channel in Buffer). Add #Shorts to the YouTube title."
+}

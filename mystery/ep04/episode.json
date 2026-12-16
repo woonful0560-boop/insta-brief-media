@@ -1,0 +1,16 @@
+{"title": "The Voice Inside", "format": "one-shot", "part": 1, "cover": "t01",
+ "question": "A OR B?",
+ "A": "Go in", "B": "Walk away, call the desk",
+ "scenes": [
+  {"img": "t01", "caption": "\"Come in, dear! I'm in the bathroom!\"", "dur": 3.5},
+  {"img": "t02", "caption": "1:12 AM. Back at my hotel. Traveling alone.", "dur": 3.5},
+  {"img": "t03", "caption": "Light under my door. I'd switched it off.", "dur": 3.5},
+  {"img": "t04", "caption": "I knocked. \"Hello? Who's in there?\"", "dur": 3.5},
+  {"img": "t05", "caption": "\"Housekeeping! Almost done. Come on in!\"", "dur": 3.5},
+  {"img": "t06", "caption": "Her voice came from deep inside the room.", "dur": 3.5},
+  {"img": "t07", "caption": "Go in... or walk back to the elevator?", "dur": 3.5}
+ ],
+ "dilemma_img": "t06", "dilemma_dur": 3.5,
+ "reveal": {"img": "t06", "answer": "B", "circle": [540, 770, 290], "dur": 5.5,
+            "why": "Two feet blocked the light. Someone stood right behind the door."}
+}

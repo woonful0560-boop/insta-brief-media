@@ -1,0 +1,100 @@
+{
+ "camera": {
+  "pos": [
+   0.2,
+   1.5,
+   -3.5999999999999996
+  ],
+  "look": [
+   0,
+   1.2,
+   4
+  ],
+  "fov": 44
+ },
+ "figures": [
+  {
+   "build": "female",
+   "color": "#1b1e22",
+   "pants": "#121417",
+   "skin": "#1d1a18",
+   "hair": "ponytail",
+   "hair_color": "#0e0e10",
+   "h": 1.66,
+   "pos": [
+    0.0,
+    -2.0
+   ],
+   "rot": 0,
+   "pose": "phone",
+   "prop": "phone"
+  }
+ ],
+ "props": [
+  {
+   "type": "door",
+   "pos": [
+    0,
+    0,
+    -5.9
+   ],
+   "rot": 0,
+   "gap": true
+  }
+ ],
+ "lights": [
+  {
+   "type": "spot",
+   "pos": [
+    0,
+    2.6,
+    -0.5
+   ],
+   "target": [
+    0,
+    1.0,
+    -2.0
+   ],
+   "intensity": 35,
+   "dist": 8,
+   "angle": 35,
+   "color": "#ffc779",
+   "shadow": true
+  },
+  {
+   "type": "point",
+   "pos": [
+    0.3,
+    1.7,
+    -0.9
+   ],
+   "intensity": 3,
+   "dist": 3,
+   "color": "#f2a541"
+  },
+  {
+   "type": "point",
+   "pos": [
+    0,
+    2.35,
+    3.8
+   ],
+   "intensity": 6,
+   "dist": 8,
+   "color": "#c0283a"
+  }
+ ],
+ "env": "hallway",
+ "env_opts": {
+  "length": 10,
+  "exit": true,
+  "sconce": 1.6,
+  "lamp": 2.2
+ },
+ "mood": {
+  "fog": 0.07,
+  "exposure": 1.25,
+  "ambient": 0.26
+ },
+ "seed": 47
+}

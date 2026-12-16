@@ -1,0 +1,174 @@
+{
+ "camera": {
+  "pos": [
+   0.9,
+   1.35,
+   -3.0
+  ],
+  "look": [
+   -0.1,
+   1.0,
+   -5.9
+  ],
+  "fov": 46
+ },
+ "figures": [
+  {
+   "build": "female",
+   "color": "#1b1e22",
+   "pants": "#121417",
+   "skin": "#1d1a18",
+   "hair": "ponytail",
+   "hair_color": "#0e0e10",
+   "h": 1.66,
+   "pos": [
+    -0.25,
+    -5.0
+   ],
+   "rot": 185,
+   "pose": "stop"
+  }
+ ],
+ "props": [
+  {
+   "type": "door",
+   "pos": [
+    0,
+    0,
+    -5.9
+   ],
+   "rot": 0,
+   "gap": false
+  },
+  {
+   "type": "glow",
+   "size": [
+    0.24000000000000002,
+    0.015,
+    0.02
+   ],
+   "pos": [
+    -0.335,
+    0.01,
+    -5.78
+   ],
+   "color": "#f2a541",
+   "power": 6
+  },
+  {
+   "type": "glow",
+   "size": [
+    0.15,
+    0.015,
+    0.02
+   ],
+   "pos": [
+    0.0,
+    0.01,
+    -5.78
+   ],
+   "color": "#f2a541",
+   "power": 6
+  },
+  {
+   "type": "glow",
+   "size": [
+    0.24000000000000002,
+    0.015,
+    0.02
+   ],
+   "pos": [
+    0.335,
+    0.01,
+    -5.78
+   ],
+   "color": "#f2a541",
+   "power": 6
+  },
+  {
+   "type": "box",
+   "size": [
+    0.13,
+    0.05,
+    0.03
+   ],
+   "pos": [
+    -0.145,
+    0.025,
+    -5.79
+   ],
+   "color": "#000000",
+   "rough": 1
+  },
+  {
+   "type": "box",
+   "size": [
+    0.13,
+    0.05,
+    0.03
+   ],
+   "pos": [
+    0.145,
+    0.025,
+    -5.79
+   ],
+   "color": "#000000",
+   "rough": 1
+  }
+ ],
+ "lights": [
+  {
+   "type": "spot",
+   "pos": [
+    0,
+    2.6,
+    -3.0
+   ],
+   "target": [
+    0,
+    0.8,
+    -5.9
+   ],
+   "intensity": 35,
+   "dist": 9,
+   "angle": 38,
+   "color": "#ffc779",
+   "shadow": true
+  },
+  {
+   "type": "point",
+   "pos": [
+    0.9,
+    2.2,
+    -1.5
+   ],
+   "intensity": 3,
+   "dist": 6,
+   "color": "#58c4ce"
+  },
+  {
+   "type": "point",
+   "pos": [
+    0,
+    1.0,
+    -5.300000000000001
+   ],
+   "intensity": 4,
+   "dist": 3,
+   "color": "#c0283a"
+  }
+ ],
+ "env": "hallway",
+ "env_opts": {
+  "length": 10,
+  "exit": false,
+  "sconce": 1.6,
+  "lamp": 2.2
+ },
+ "mood": {
+  "fog": 0.07,
+  "exposure": 1.25,
+  "ambient": 0.26
+ },
+ "seed": 45
+}
