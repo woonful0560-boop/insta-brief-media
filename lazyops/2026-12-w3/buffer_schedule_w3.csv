@@ -1,0 +1,56 @@
+slot,content,type,due_et,due_kst,media,caption
+reel_a,Reel A — Invoice Follow-Ups on Autopilot,reel,2026-12-21T19:00:00-05:00,2026-12-22 09:00 KST,reels/reel_a_invoice_reminders.mp4,"Invoice follow-ups: from manual emails to zero minutes.
+
+If you bill through Stripe, the reminders are already built in:
+1️⃣ Settings → Billing → turn on reminders for unpaid invoices
+2️⃣ Choose when they go out: before, on, or after the due date
+3️⃣ Brand the email + keep the payment link in it
+
+Setup: ~10 minutes, once. Other invoicing tools have a similar switch. Check yours.
+
+📌 Save this for the day you build it.
+💬 Comment STACK and I'll DM you the full cheat sheet (stack + workflows + prompts).
+🔗 Or grab it free from the link in bio.
+
+#freelancetips #invoicing #getpaid #stripe #solobusiness #smallbusinesstips #automateit"
+carousel_a,Carousel A — The $0 Client-Intake Stack,carousel,2026-12-22T08:30:00-05:00,2026-12-22 22:30 KST,carousel/carousel_a_intake_stack/slide_*.png,"The $0 client-intake stack 🧱
+
+→ Tally (free): intake form, unlimited forms + submissions
+→ Calendly (free): 1 event type for the discovery call
+→ Fathom (free): records + transcribes the call
+→ Zapier (free, 100 tasks/mo): form answer → tracker row
+
+Setup: one afternoon. Upgrade only when a free limit actually blocks you.
+
+📌 Save this for the day you build it.
+💬 Comment STACK and I'll DM you the full cheat sheet (stack + workflows + prompts).
+🔗 Or grab it free from the link in bio.
+
+#freelancebusiness #clientonboarding #nocodetools #zapier #calendly #onepersonbusiness"
+reel_b,Reel B — The 3-Step Call Follow-Up,reel,2026-12-23T19:00:00-05:00,2026-12-24 09:00 KST,reels/reel_b_call_followup.mp4,"Call follow-up email: ~20 minutes → ~3 (typical, not a promise).
+
+The 3-step version:
+1️⃣ Record: Fathom's free plan records + transcribes your calls
+2️⃣ Draft: paste the summary into your AI → ""5-line recap email: decisions, next steps, owners, dates""
+3️⃣ Review: fix names, check numbers, send
+
+You stop rewriting notes from memory. You start editing a draft.
+
+📌 Save this for the day you build it.
+💬 Comment STACK and I'll DM you the full cheat sheet (stack + workflows + prompts).
+🔗 Or grab it free from the link in bio.
+
+#clientcalls #aiprompts #followupemail #solofounder #consultinglife #aiproductivity"
+carousel_b,Carousel B — The Lead-Reply Flow,carousel,2026-12-24T08:30:00-05:00,2026-12-24 22:30 KST,carousel/carousel_b_lead_reply_flow/slide_*.png,"The lead-reply flow: new lead → a drafted reply waiting in Gmail.
+
+→ TRIGGER: Make watches your Tally lead form
+→ AI STEP: one prompt scores fit 1–5 + drafts a 4-line reply
+→ OUTPUT: Gmail draft + a row in your sheet
+
+You still hit send. Make's free plan (1,000 credits/mo) covers a small inbound flow; AI API usage is separate.
+
+📌 Save this for the day you build it.
+💬 Comment STACK and I'll DM you the full cheat sheet (stack + workflows + prompts).
+🔗 Or grab it free from the link in bio.
+
+#makecom #leadgeneration #aiautomation #workflowautomation #solofounder #salesautomation"
