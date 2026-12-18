@@ -1,0 +1,16 @@
+{"title": "The Second Taxi", "format": "one-shot", "part": 1, "cover": "t01",
+ "question": "A OR B?",
+ "A": "The first taxi", "B": "The second taxi",
+ "scenes": [
+  {"img": "t01", "caption": "I booked ONE taxi. TWO showed up.", "dur": 3.5},
+  {"img": "t02", "caption": "11:48 PM. Heavy snow. I ordered a ride.", "dur": 3.5},
+  {"img": "t03", "caption": "Two minutes later, a taxi pulled up.", "dur": 3.5},
+  {"img": "t04", "caption": "Then a second one. Same company. Same color.", "dur": 3.5},
+  {"img": "t05", "caption": "Both drivers called out my name.", "dur": 3.5},
+  {"img": "t06", "caption": "\"Hop in! It's freezing out there!\"", "dur": 3.5},
+  {"img": "t07", "caption": "My app showed only ONE car. Which one?", "dur": 3.5}
+ ],
+ "dilemma_img": "t06", "dilemma_dur": 3.5,
+ "reveal": {"img": "t06", "answer": "A", "circle": [765, 430, 235], "dur": 5.5,
+            "why": "Taxi B was buried in snow. It was parked there before I booked."}
+}
