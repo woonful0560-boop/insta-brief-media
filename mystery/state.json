@@ -1,7 +1,7 @@
 {
  "series": "CHOOSE-YOUR-ANSWER MYSTERY",
  "bible": "mystery/bible.md",
- "next_episode": 5,
+ "next_episode": 6,
  "buffer": {
   "org": "6b102c822fc67e30bc031d2a",
   "channel": "6b116fb48541f09ecb2fdccb"
@@ -178,12 +178,35 @@
    "shorts_path": "mystery/ep04/shorts/",
    "built_commit": "d3176f02e77628dc9592c5d73409730e5630b0e8",
    "instagram_url": "https://www.instagram.com/reel/Dg_WaGDtTZF/"
+  },
+  "5": {
+   "title": "THE SECOND TAXI",
+   "format": "one-shot",
+   "premise": "11:48 PM, heavy snow, one taxi booked, two identical taxis arrive and both drivers call your name; the app shows only one car.",
+   "options": {
+    "A": "The first taxi",
+    "B": "The second taxi"
+   },
+   "answer": "A",
+   "clue": "Taxi B's roof and hood are buried in snow: it was parked there long before the booking.",
+   "hook_text": "99% PICK WRONG",
+   "hook_mark": "circle:685,790,190 (snowy roof of taxi B)",
+   "caption_line1": "You booked ONE taxi. TWO showed up. 🚕❄️",
+   "status": "posted",
+   "posted_at": "2026-12-18T00:45:00Z",
+   "image_path": "mystery/ep05/t01..t07.png (lowpoly, local render; slides committed)",
+   "metricool_id": 473757471,
+   "credits_used": 0,
+   "shorts_path": "mystery/ep05/shorts/",
+   "tts": false,
+   "public_url": "https://www.instagram.com/reel/DhEfynVBnNU/"
   }
  },
  "used_premises": [
   "two building managers at the door",
   "elevator stops at a floor that doesn't exist",
   "stranger's car vs the last bus (bus headlights in the fog)",
-  "hotel room voice says come in (feet shadows under the door)"
+  "hotel room voice says come in (feet shadows under the door)",
+  "THE SECOND TAXI"
  ]
 }
