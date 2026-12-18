@@ -1,0 +1,49 @@
+{
+  "org_limit": 10,
+  "org_scheduled": 0,
+  "by_channel": {},
+  "other_channels_scheduled": 0,
+  "reserve_for_others": 2,
+  "free_total": 10,
+  "free_for_lazyops": 8,
+  "already_in_week": [],
+  "order": [
+    "reel_a",
+    "carousel_a",
+    "carousel_b",
+    "reel_b"
+  ],
+  "schedule": [
+    "reel_a",
+    "carousel_a",
+    "carousel_b",
+    "reel_b"
+  ],
+  "defer": [],
+  "skip_duplicate": [],
+  "created": [
+    {
+      "slot": "reel_a",
+      "post_id": "6b252566170ef80f0f1f883b",
+      "dueAt": "2026-12-22T09:00:00+09:00"
+    },
+    {
+      "slot": "carousel_a",
+      "post_id": "6b252566860507697de5fabd",
+      "dueAt": "2026-12-22T22:30:00+09:00"
+    },
+    {
+      "slot": "reel_b",
+      "post_id": "6b252567897aab219c59b635",
+      "dueAt": "2026-12-24T09:00:00+09:00"
+    },
+    {
+      "slot": "carousel_b",
+      "post_id": "6b25256760466eaf3e7012bf",
+      "dueAt": "2026-12-24T22:30:00+09:00"
+    }
+  ],
+  "deferred": [],
+  "channel": "6b1fedb9ce80d47a49afc1ff",
+  "org_scheduled_after": 4
+}
