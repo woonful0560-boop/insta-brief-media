@@ -1,7 +1,7 @@
 {
  "series": "CHOOSE-YOUR-ANSWER MYSTERY",
  "bible": "mystery/bible.md",
- "next_episode": 6,
+ "next_episode": 7,
  "buffer": {
   "org": "6b102c822fc67e30bc031d2a",
   "channel": "6b116fb48541f09ecb2fdccb"
@@ -200,6 +200,25 @@
    "shorts_path": "mystery/ep05/shorts/",
    "tts": false,
    "public_url": "https://www.instagram.com/reel/DhEfynVBnNU/"
+  },
+  "6": {
+   "title": "THE GARAGE GUARD",
+   "format": "one-shot",
+   "premise": "1:20 AM, empty parking garage, your car won't start; a man in a security vest offers to fix it and says the stairs lock at night; the hood was already popped before you arrived.",
+   "options": {
+    "A": "Let him fix the car",
+    "B": "Walk to the EXIT"
+   },
+   "answer": "B",
+   "hook_text": "DON'T TRUST HIM",
+   "hook_mark": "circle:660,880,200",
+   "status": "posted",
+   "posted_at": "2026-12-21T00:47:00Z",
+   "image_path": "mystery/ep06/t01..t07 (scene*.json, low-poly offline)",
+   "metricool_id": 477720326,
+   "credits_used": 0,
+   "shorts_path": "mystery/ep06/shorts/",
+   "instagram_url": "https://www.instagram.com/reel/DhMOZJbzieP/"
   }
  },
  "used_premises": [
@@ -207,6 +226,7 @@
   "elevator stops at a floor that doesn't exist",
   "stranger's car vs the last bus (bus headlights in the fog)",
   "hotel room voice says come in (feet shadows under the door)",
-  "THE SECOND TAXI"
+  "THE SECOND TAXI",
+  "parking garage fake guard (hood already popped)"
  ]
 }
