@@ -1,0 +1,16 @@
+{"title": "The Garage Guard", "format": "one-shot", "part": 1, "cover": "t01",
+ "question": "A OR B?",
+ "A": "Let him fix the car", "B": "Walk to the EXIT",
+ "scenes": [
+  {"img": "t01", "caption": "He was waiting right next to my car.", "dur": 3.5},
+  {"img": "t02", "caption": "1:20 AM. Empty parking garage. Just my car.", "dur": 3.5},
+  {"img": "t03", "caption": "I turned the key. Nothing. Not even a click.", "dur": 3.5},
+  {"img": "t04", "caption": "Then a man in a security vest walked over.", "dur": 3.5},
+  {"img": "t05", "caption": "\"Dead battery. I can fix it. Pop the hood.\"", "dur": 3.5},
+  {"img": "t06", "caption": "\"Stairs lock at night. Just stay with me.\"", "dur": 3.5},
+  {"img": "t07", "caption": "The EXIT sign was still glowing. Stay or go?", "dur": 3.5}
+ ],
+ "dilemma_img": "t05", "dilemma_dur": 3.0,
+ "reveal": {"img": "t03", "answer": "B", "circle": [365, 620, 310], "dur": 5.5,
+            "why": "My hood was already open. Someone got there first."}
+}
