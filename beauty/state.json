@@ -33,9 +33,11 @@
       "date": "2026-12-22",
       "topic": "Winter barrier creams in Olive Young US top 20",
       "hook": "4 winter barrier creams in Olive Young's top 20",
-      "status": "carousel_sent",
+      "status": "posted",
       "post_ids": {
-        "carousel": "6b29d244b3fbd43a63a3eb4b"
+        "carousel": "6b29d244b3fbd43a63a3eb4b",
+        "reel": "6b29d3d7b3b57be55d0cb117",
+        "story": "6b29d49c63db521ce1134b13"
       },
       "products": [
         "Centellian24 Madeca Cream Time Reverse (#4)",
@@ -43,7 +45,13 @@
         "Dr.Althea 345 Relief Cream (#13)",
         "S.NATURE Aqua Squalane Moisturizing Cream (#18)"
       ],
-      "commit": "a8f2f4198724d75cdb21fc69809bcff04159adf1"
+      "commit": "a8f2f4198724d75cdb21fc69809bcff04159adf1",
+      "sent_utc": {
+        "carousel": "2026-12-22T01:29Z",
+        "reel": "2026-12-22T01:37Z",
+        "story": "2026-12-22T01:38:44Z"
+      },
+      "notes": "Ranks/prices from Olive Young US daily best-sellers + product pages (Global best-seller page did not render). AESTURA (#2) skipped: covered in Awards posts."
     }
   ]
 }
