@@ -6,7 +6,8 @@
     "Olive Young Awards 2026 winners by price tier",
     "Olive Young Awards 2026 winners by skin concern",
     "PDRN cream comparison (REVION Rx, Rejuchiol, Dr.REJUPD)",
-    "Niacinamide+TXA vs azelaic acid serums (Anua, Olive Young US top 15)"
+    "Niacinamide+TXA vs azelaic acid serums (Anua, Olive Young US top 15)",
+    "Winter barrier creams in Olive Young US top 20 (Centellian24, ILLIYOON, Dr.Althea 345, S.NATURE)"
   ],
   "posts": [
     {
@@ -27,6 +28,22 @@
       "sent_utc": {
         "story": "2026-12-19T01:40:25Z"
       }
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Winter barrier creams in Olive Young US top 20",
+      "hook": "4 winter barrier creams in Olive Young's top 20",
+      "status": "carousel_sent",
+      "post_ids": {
+        "carousel": "6b29d244b3fbd43a63a3eb4b"
+      },
+      "products": [
+        "Centellian24 Madeca Cream Time Reverse (#4)",
+        "ILLIYOON Ceramide Ato Concentrate Cream (#10)",
+        "Dr.Althea 345 Relief Cream (#13)",
+        "S.NATURE Aqua Squalane Moisturizing Cream (#18)"
+      ],
+      "commit": "a8f2f4198724d75cdb21fc69809bcff04159adf1"
     }
   ]
 }
