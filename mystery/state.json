@@ -234,7 +234,7 @@
    "hook_mark": "circle:458,950,290 (pointing man)",
    "reveal_circle": "panel 500,460 r290 (scene08)",
    "caption_line1": "Home alone. A stranger outside is yelling \"GET OUT.\"",
-   "status": "scheduled",
+   "status": "posted",
    "posted_at": "2026-12-23T00:45:00Z",
    "image_path": "B-lowpoly: mystery/ep07/scene*.json -> t01..t08 (slides committed)",
    "metricool_id": 481533254,
@@ -242,7 +242,8 @@
    "credits_used": 0,
    "tts": false,
    "shorts_path": "mystery/ep07/shorts/",
-   "built_commit": "a4083c2545807ab4e88045645af2b4864fe48492"
+   "built_commit": "a4083c2545807ab4e88045645af2b4864fe48492",
+   "instagram_url": "https://www.instagram.com/reel/DhRXz8ltjfy/"
   }
  },
  "used_premises": [
