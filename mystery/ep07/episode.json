@@ -1,0 +1,59 @@
+{
+ "title": "The Man in the Snow",
+ "format": "one-shot",
+ "part": 1,
+ "cover": "t01",
+ "question": "A OR B?",
+ "A": "Run outside to him",
+ "B": "Lock up and stay in",
+ "scenes": [
+  {
+   "img": "t01",
+   "caption": "A stranger in my yard was pointing at my house.",
+   "dur": 3.5
+  },
+  {
+   "img": "t02",
+   "caption": "11:26 PM. Snowstorm. I was home alone.",
+   "dur": 3.5
+  },
+  {
+   "img": "t03",
+   "caption": "He shouted: \"Get out of there. Right now!\"",
+   "dur": 3.5
+  },
+  {
+   "img": "t04",
+   "caption": "No way. I had locked the front door at six.",
+   "dur": 3.5
+  },
+  {
+   "img": "t05",
+   "caption": "I called for help. Twenty minutes away.",
+   "dur": 3.5
+  },
+  {
+   "img": "t06",
+   "caption": "I checked the back yard. Quiet. Nobody there.",
+   "dur": 3.5
+  },
+  {
+   "img": "t07",
+   "caption": "\"Please,\" he begged. \"Just walk to me.\"",
+   "dur": 3.5
+  }
+ ],
+ "dilemma_img": "t07",
+ "dilemma_dur": 3.0,
+ "reveal": {
+  "img": "t08",
+  "answer": "A",
+  "circle": [
+   500,
+   460,
+   290
+  ],
+  "dur": 5.5,
+  "why": "Footprints go in. None come out. Someone was inside."
+ }
+}
