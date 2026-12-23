@@ -1,7 +1,7 @@
 {
  "series": "CHOOSE-YOUR-ANSWER MYSTERY",
  "bible": "mystery/bible.md",
- "next_episode": 7,
+ "next_episode": 8,
  "buffer": {
   "org": "6b102c822fc67e30bc031d2a",
   "channel": "6b116fb48541f09ecb2fdccb"
@@ -219,6 +219,30 @@
    "credits_used": 0,
    "shorts_path": "mystery/ep06/shorts/",
    "instagram_url": "https://www.instagram.com/reel/DhMOZJbzieP/"
+  },
+  "7": {
+   "title": "THE MAN IN THE SNOW",
+   "format": "one-shot",
+   "premise": "11:26 PM, snowstorm, home alone; a stranger in the yard points at your house and shouts get out; front door locked; back yard looks quiet.",
+   "options": {
+    "A": "Run outside to him",
+    "B": "Lock up and stay in"
+   },
+   "answer": "A",
+   "clue": "One line of footprints in the snow goes to the back door and none come out: someone is already inside (scene 6)",
+   "hook_text": "STAY OR RUN?",
+   "hook_mark": "circle:458,950,290 (pointing man)",
+   "reveal_circle": "panel 500,460 r290 (scene08)",
+   "caption_line1": "Home alone. A stranger outside is yelling \"GET OUT.\"",
+   "status": "scheduled",
+   "posted_at": "2026-12-23T00:45:00Z",
+   "image_path": "B-lowpoly: mystery/ep07/scene*.json -> t01..t08 (slides committed)",
+   "metricool_id": 481533254,
+   "metricool_uuid": "7130229056722521498",
+   "credits_used": 0,
+   "tts": false,
+   "shorts_path": "mystery/ep07/shorts/",
+   "built_commit": "a4083c2545807ab4e88045645af2b4864fe48492"
   }
  },
  "used_premises": [
@@ -227,6 +251,7 @@
   "stranger's car vs the last bus (bus headlights in the fog)",
   "hotel room voice says come in (feet shadows under the door)",
   "THE SECOND TAXI",
-  "parking garage fake guard (hood already popped)"
+  "parking garage fake guard (hood already popped)",
+  "stranger in the snowy yard says get out (one-way footprints to the back door)"
  ]
 }
