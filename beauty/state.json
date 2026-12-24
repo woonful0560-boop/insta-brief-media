@@ -7,7 +7,8 @@
     "Olive Young Awards 2026 winners by skin concern",
     "PDRN cream comparison (REVION Rx, Rejuchiol, Dr.REJUPD)",
     "Niacinamide+TXA vs azelaic acid serums (Anua, Olive Young US top 15)",
-    "Winter barrier creams in Olive Young US top 20 (Centellian24, ILLIYOON, Dr.Althea 345, S.NATURE)"
+    "Winter barrier creams in Olive Young US top 20 (Centellian24, ILLIYOON, Dr.Althea 345, S.NATURE)",
+    "Winter Korean sunscreens in Olive Young US most-popular top 12 (SKIN1004, ROUND LAB UVLOCK, MEDIHEAL, GOODAL)"
   ],
   "posts": [
     {
@@ -52,6 +53,30 @@
         "story": "2026-12-22T01:38:44Z"
       },
       "notes": "Ranks/prices from Olive Young US daily best-sellers + product pages (Global best-seller page did not render). AESTURA (#2) skipped: covered in Awards posts."
+    },
+    {
+      "date": "2026-12-24",
+      "topic": "Winter Korean sunscreens in Olive Young US most-popular top 12 (SKIN1004, ROUND LAB UVLOCK, MEDIHEAL, GOODAL)",
+      "hook": "4 Korean sunscreens worth wearing in winter",
+      "status": "posted",
+      "post_ids": {
+        "carousel": "6b2c752bf4651c6202c8a8c2",
+        "reel": "6b2c76ab2880381f1927e6c3",
+        "story": "6b2c770dfd474052d295a735"
+      },
+      "products": [
+        "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
+        "ROUND LAB Birch Juice Moisturizing UVLOCK SPF 45",
+        "MEDIHEAL Madecassoside Moisture Sun Serum",
+        "GOODAL Heartleaf Soothing Zinc 100 Mineral Sunscreen"
+      ],
+      "commit": "fe4e59b1b587e3f8e94a2fa5600d2e39ae7ae7ca",
+      "sent_utc": {
+        "carousel": "2026-12-24T01:28Z",
+        "reel": "2026-12-24T01:35Z",
+        "story": "2026-12-24T01:36:25Z"
+      },
+      "notes": "Popularity from Olive Young US Sunscreens 'Most Popular' sort (#3,#6,#11,#12; exact ranks not shown since page date unverified). Olive Young US list prices. d'Alba tone-up (#1) skipped: ingredient source unclear."
     }
   ]
 }
