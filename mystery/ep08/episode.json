@@ -1,0 +1,59 @@
+{
+ "title": "The Night Cleaner",
+ "format": "one-shot",
+ "part": 1,
+ "cover": "t01",
+ "question": "A OR B?",
+ "A": "Get in the elevator",
+ "B": "Take the dark stairs",
+ "scenes": [
+  {
+   "img": "t01",
+   "caption": "The elevator opened. A stranger was already inside.",
+   "dur": 3.5
+  },
+  {
+   "img": "t02",
+   "caption": "12:47 AM. I was the last one on floor 9.",
+   "dur": 3.5
+  },
+  {
+   "img": "t03",
+   "caption": "Last night, someone broke into our office.",
+   "dur": 3.5
+  },
+  {
+   "img": "t04",
+   "caption": "\"Going down? I'm just the night cleaner.\"",
+   "dur": 3.5
+  },
+  {
+   "img": "t05",
+   "caption": "The stairs? Dark. And completely silent.",
+   "dur": 3.5
+  },
+  {
+   "img": "t06",
+   "caption": "\"Come on in,\" he said. He never turned around.",
+   "dur": 3.5
+  },
+  {
+   "img": "t07",
+   "caption": "The doors started to close. I had to choose.",
+   "dur": 3.5
+  }
+ ],
+ "dilemma_img": "t07",
+ "dilemma_dur": 3.0,
+ "reveal": {
+  "img": "t08",
+  "answer": "B",
+  "circle": [
+   529,
+   475,
+   230
+  ],
+  "dur": 5.5,
+  "why": "Check the mirror. He's hiding a crowbar."
+ }
+}

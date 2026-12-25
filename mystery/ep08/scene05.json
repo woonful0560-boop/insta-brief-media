@@ -1,0 +1,56 @@
+{
+ "camera": {
+  "pos": [
+   0.1,
+   1.6,
+   2.0
+  ],
+  "look": [
+   0,
+   1.75,
+   -3
+  ],
+  "fov": 50
+ },
+ "figures": [],
+ "props": [],
+ "lights": [
+  {
+   "type": "spot",
+   "pos": [
+    0.2,
+    1.8,
+    2.4
+   ],
+   "target": [
+    0,
+    0.7,
+    -2.4
+   ],
+   "intensity": 160,
+   "dist": 12,
+   "angle": 22,
+   "color": "#cfe6ff",
+   "shadow": true
+  },
+  {
+   "type": "point",
+   "pos": [
+    0,
+    3.4,
+    -4.0
+   ],
+   "intensity": 14,
+   "dist": 5,
+   "color": "#c0283a"
+  }
+ ],
+ "env": "stairwell",
+ "env_opts": {},
+ "mood": {
+  "fog": 0.07,
+  "exposure": 1.1,
+  "ambient": 0.2
+ },
+ "seed": 85
+}
