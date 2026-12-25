@@ -1,0 +1,54 @@
+slot,content,type,due_et,due_kst,media,caption
+reel_a,Reel A — Every Receipt in One Gmail Search,reel,2026-12-28T19:00:00-05:00,2026-12-29 09:00 KST,reels/reel_a_receipts_search.mp4,"Every 2026 receipt in one Gmail search. No extra app.
+
+1️⃣ Search: subject:(receipt OR invoice) after:2026/01/01 (add has:attachment for PDFs only)
+2️⃣ Create filter → apply label ""Receipts 2027"" to new ones
+3️⃣ Tick archive so they skip your inbox
+
+Setup: ~5 minutes. Next tax season you open one label instead of 12 months of email.
+
+📌 Save this for the day you build it.
+💬 Comment STACK and I'll DM you the full cheat sheet (stack + workflows + prompts).
+🔗 Or grab it free from the link in bio.
+
+#gmailtips #taxseason #receipts #bookkeepingtips #solopreneurlife #emailhacks"
+carousel_a,Carousel A — The 30-Minute Subscription Audit Stack,carousel,2026-12-29T08:30:00-05:00,2026-12-29 22:30 KST,carousel/carousel_a_subscription_audit/slide_*.png,"The 30-minute subscription audit 🧾
+
+→ Bank CSV: 12 months of transactions
+→ Google Sheets: sort by merchant, spot the repeats
+→ Your AI: ""list recurring charges, flag duplicates"" (strip account numbers first)
+→ Google Calendar: a reminder 7 days before each renewal you keep
+
+All free. Do it before the new year bills land.
+
+📌 Save this for the day you build it.
+💬 Comment STACK and I'll DM you the full cheat sheet (stack + workflows + prompts).
+🔗 Or grab it free from the link in bio.
+
+#subscriptionaudit #saasstack #smallbusinessfinance #googlesheets #newyearreset #solofounders"
+reel_b,Reel B — Offer Page From Client Words,reel,2026-12-30T19:00:00-05:00,2026-12-31 09:00 KST,reels/reel_b_offer_page_words.mp4,"Offer page copy: ~3 hours → ~45 minutes (typical, not a promise).
+
+1️⃣ Collect 5 call transcripts or client emails (remove private details first)
+2️⃣ Prompt: ""List the pains that repeat across these. Quote exact phrases. No summaries.""
+3️⃣ Drop the phrases into headline → problem → outcome → FAQ
+
+New-year offer, written in your clients' words, not yours.
+
+📌 Save this for the day you build it.
+💬 Comment STACK and I'll DM you the full cheat sheet (stack + workflows + prompts).
+🔗 Or grab it free from the link in bio.
+
+#copywritingtips #offerpage #aiprompts #freelancecoach #onepersonbusiness #landingpage"
+carousel_b,Carousel B — The Renewal Radar Flow,carousel,2026-12-31T08:30:00-05:00,2026-12-31 22:30 KST,carousel/carousel_b_renewal_radar/slide_*.png,"The renewal radar: renewal email → a calendar warning 7 days before the charge.
+
+→ TRIGGER: n8n watches Gmail for subject:(renewal OR subscription)
+→ AI STEP: pull vendor, amount, renewal date as JSON (null if unsure)
+→ OUTPUT: a row in Google Sheets + a Google Calendar event
+
+n8n Starter is €20/mo billed annually (2.5K executions), with a free trial. AI API usage is separate.
+
+📌 Save this for the day you build it.
+💬 Comment STACK and I'll DM you the full cheat sheet (stack + workflows + prompts).
+🔗 Or grab it free from the link in bio.
+
+#n8n #workflowautomation #nocodeautomation #aiworkflow #bootstrapped #saasspend"
