@@ -1,7 +1,7 @@
 {
  "series": "CHOOSE-YOUR-ANSWER MYSTERY",
  "bible": "mystery/bible.md",
- "next_episode": 8,
+ "next_episode": 9,
  "buffer": {
   "org": "6b102c822fc67e30bc031d2a",
   "channel": "6b116fb48541f09ecb2fdccb"
@@ -244,6 +244,31 @@
    "shorts_path": "mystery/ep07/shorts/",
    "built_commit": "a4083c2545807ab4e88045645af2b4864fe48492",
    "instagram_url": "https://www.instagram.com/reel/DhRXz8ltjfy/"
+  },
+  "8": {
+   "title": "THE NIGHT CLEANER",
+   "format": "one-shot",
+   "premise": "12:47 AM, last one on floor 9; the elevator opens with a stranger inside who says he's the night cleaner; the office was broken into last night; the stairwell is dark.",
+   "options": {
+    "A": "Get in the elevator",
+    "B": "Take the dark stairs"
+   },
+   "answer": "B",
+   "clue": "The elevator mirror shows his back: he hides a crowbar (scene 6)",
+   "hook_text": "RIDE WITH HIM?",
+   "hook_mark": "circle:447,900,230 (man in the elevator)",
+   "reveal_circle": "panel 529,475 r230 (scene08)",
+   "caption_line1": "The elevator opens. He's already inside. Would you ride?",
+   "status": "posted",
+   "posted_at": "2026-12-25T00:45:00Z",
+   "image_path": "B-lowpoly: mystery/ep08/scene*.json -> t01..t08 (slides committed)",
+   "metricool_id": 484997010,
+   "metricool_uuid": "-6964373811827355709",
+   "credits_used": 0,
+   "tts": false,
+   "shorts_path": "mystery/ep08/shorts/",
+   "built_commit": "ebbc4a657fe054edd02d3a150abbe7eb51089ab4",
+   "instagram_url": "https://www.instagram.com/reel/DhWhWt6hzIh/"
   }
  },
  "used_premises": [
@@ -253,6 +278,7 @@
   "hotel room voice says come in (feet shadows under the door)",
   "THE SECOND TAXI",
   "parking garage fake guard (hood already popped)",
-  "stranger in the snowy yard says get out (one-way footprints to the back door)"
+  "stranger in the snowy yard says get out (one-way footprints to the back door)",
+  "night cleaner in the elevator (mirror shows a hidden crowbar)"
  ]
 }
