@@ -83,9 +83,11 @@
       "date": "2026-12-26",
       "topic": "Lip picks in Olive Young US daily makeup top 25 (LOSY KIM PDRN lip ampoule, rom&nd Juicy Lasting Tint, rom&nd Glasting Color Gloss, DINTO Blur-glowy)",
       "hook": "4 lip picks in Olive Young's top 25 today",
-      "status": "carousel_sent",
+      "status": "posted",
       "post_ids": {
-        "carousel": "6b2f18279150bd720a7b0cb9"
+        "carousel": "6b2f18279150bd720a7b0cb9",
+        "reel": "6b2f198373b72b98a4ea4373",
+        "story": "6b2f1ac31190b2fe84d3af3e"
       },
       "products": [
         "LOSY KIM PDRN Tinted Lip Ampoule (#6)",
@@ -95,7 +97,9 @@
       ],
       "commit": "37b9fbd7b48dbff99933263f9c54223c187bb141",
       "sent_utc": {
-        "carousel": "2026-12-26T01:29Z"
+        "carousel": "2026-12-26T01:29Z",
+        "reel": "2026-12-26T01:36:52.525Z",
+        "story": "2026-12-26T01:39:21Z"
       },
       "notes": "Ranks/prices from Olive Young US daily makeup best-sellers (categoryId=D02) checked Dec 26; OY US product pages blocked, so ingredients from 2 retailers each (Soko Glam+Ulta for rom&nd; Dodoskin+Holiholic for LOSY KIM; StyleKorean+Dodoskin for DINTO). alternativestereo Lip Potion (#25) skipped: no verified details."
     }
