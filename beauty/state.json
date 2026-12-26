@@ -8,7 +8,8 @@
     "PDRN cream comparison (REVION Rx, Rejuchiol, Dr.REJUPD)",
     "Niacinamide+TXA vs azelaic acid serums (Anua, Olive Young US top 15)",
     "Winter barrier creams in Olive Young US top 20 (Centellian24, ILLIYOON, Dr.Althea 345, S.NATURE)",
-    "Winter Korean sunscreens in Olive Young US most-popular top 12 (SKIN1004, ROUND LAB UVLOCK, MEDIHEAL, GOODAL)"
+    "Winter Korean sunscreens in Olive Young US most-popular top 12 (SKIN1004, ROUND LAB UVLOCK, MEDIHEAL, GOODAL)",
+    "Lip picks in Olive Young US daily makeup top 25 (LOSY KIM PDRN lip ampoule, rom&nd Juicy Lasting Tint, rom&nd Glasting Color Gloss, DINTO Blur-glowy)"
   ],
   "posts": [
     {
@@ -77,6 +78,26 @@
         "story": "2026-12-24T01:36:25Z"
       },
       "notes": "Popularity from Olive Young US Sunscreens 'Most Popular' sort (#3,#6,#11,#12; exact ranks not shown since page date unverified). Olive Young US list prices. d'Alba tone-up (#1) skipped: ingredient source unclear."
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Lip picks in Olive Young US daily makeup top 25 (LOSY KIM PDRN lip ampoule, rom&nd Juicy Lasting Tint, rom&nd Glasting Color Gloss, DINTO Blur-glowy)",
+      "hook": "4 lip picks in Olive Young's top 25 today",
+      "status": "carousel_sent",
+      "post_ids": {
+        "carousel": "6b2f18279150bd720a7b0cb9"
+      },
+      "products": [
+        "LOSY KIM PDRN Tinted Lip Ampoule (#6)",
+        "rom&nd The Juicy Lasting Tint (#8)",
+        "rom&nd Glasting Color Gloss (#12)",
+        "DINTO Blur-glowy Lip Tint (#21)"
+      ],
+      "commit": "37b9fbd7b48dbff99933263f9c54223c187bb141",
+      "sent_utc": {
+        "carousel": "2026-12-26T01:29Z"
+      },
+      "notes": "Ranks/prices from Olive Young US daily makeup best-sellers (categoryId=D02) checked Dec 26; OY US product pages blocked, so ingredients from 2 retailers each (Soko Glam+Ulta for rom&nd; Dodoskin+Holiholic for LOSY KIM; StyleKorean+Dodoskin for DINTO). alternativestereo Lip Potion (#25) skipped: no verified details."
     }
   ]
 }
