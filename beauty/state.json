@@ -102,6 +102,17 @@
         "story": "2026-12-26T01:39:21Z"
       },
       "notes": "Ranks/prices from Olive Young US daily makeup best-sellers (categoryId=D02) checked Dec 26; OY US product pages blocked, so ingredients from 2 retailers each (Soko Glam+Ulta for rom&nd; Dodoskin+Holiholic for LOSY KIM; StyleKorean+Dodoskin for DINTO). alternativestereo Lip Potion (#25) skipped: no verified details."
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "Olive Young Seoul shopping tips for foreign visitors (tax refund at the till, ₩15K/₩1M/₩5M rules, tourist stores, sale months)",
+      "hook": "6 things to know before Olive Young Seoul",
+      "status": "error_not_posted",
+      "post_ids": {
+        "carousel_deleted": "6b330ca387798c4a5e6c5b69"
+      },
+      "commit": "5b6abfc1967b28d75d0a2f631a581fe399a66cde",
+      "notes": "Carousel shareNow went to error ~2 min later: 'Instagram flagged this post as potential spam. Please edit the content and try again.' Deleted from Buffer per rule; not recreated; reel/story not posted. Files kept in beauty/2026-12-29. Not marked ready_not_posted so it is not auto-retried; owner to check grid."
     }
   ]
 }
