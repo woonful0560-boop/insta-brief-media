@@ -9,7 +9,9 @@
     "Niacinamide+TXA vs azelaic acid serums (Anua, Olive Young US top 15)",
     "Winter barrier creams in Olive Young US top 20 (Centellian24, ILLIYOON, Dr.Althea 345, S.NATURE)",
     "Winter Korean sunscreens in Olive Young US most-popular top 12 (SKIN1004, ROUND LAB UVLOCK, MEDIHEAL, GOODAL)",
-    "Lip picks in Olive Young US daily makeup top 25 (LOSY KIM PDRN lip ampoule, rom&nd Juicy Lasting Tint, rom&nd Glasting Color Gloss, DINTO Blur-glowy)"
+    "Lip picks in Olive Young US daily makeup top 25 (LOSY KIM PDRN lip ampoule, rom&nd Juicy Lasting Tint, rom&nd Glasting Color Gloss, DINTO Blur-glowy)",
+    "Olive Young Seoul shopping tips for foreign visitors (tax refund, tourist stores, sale months) — posted Dec 29 via Instagram directly",
+    "Retinoids in Olive Young US skincare top 50 (celimax Vita-A Retinal Shot Booster, COSRX Retinol 0.1 Cream, Anua Retinol 0.1 Caffeine Eye Cream, K-SECRET Seoul 1988 Retinal Liposome serum)"
   ],
   "posts": [
     {
@@ -113,6 +115,23 @@
       },
       "commit": "5b6abfc1967b28d75d0a2f631a581fe399a66cde",
       "notes": "Carousel shareNow went to error ~2 min later: 'Instagram flagged this post as potential spam. Please edit the content and try again.' Deleted from Buffer per rule; not recreated; reel/story not posted. Files kept in beauty/2026-12-29. Not marked ready_not_posted so it is not auto-retried; owner to check grid."
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Retinoids in Olive Young US skincare top 50",
+      "hook": "4 retinoids in Olive Young's top 50 now",
+      "status": "error_not_posted",
+      "post_ids": {
+        "carousel_deleted": "6b35afa65871fb99d59c01ee"
+      },
+      "products": [
+        "celimax The Vita-A Retinal Shot Tightening Booster (#8)",
+        "COSRX The Retinol 0.1 Cream (#37)",
+        "Anua Retinol 0.1 Caffeine Revitalizing Eye Cream (#46)",
+        "K-SECRET Seoul 1988 Serum Retinal Liposome 2% + Black Ginseng (#47)"
+      ],
+      "commit": "eddf82f3a4fa3a9bf95c293347f71bf3d83a808d",
+      "notes": "Carousel shareNow -> error within ~2 min: 'Instagram flagged this post as potential spam. Please edit the content and try again.' Deleted from Buffer per rule; not recreated; reel/story not posted. Second spam flag in a row (also Dec 29). Ranks from Olive Young US skincare best-sellers D01 'Trending' checked Dec 31; ingredients from Soko Glam+Ulta (celimax), Beauty Bay+Dermstore (COSRX), Ulta+Dodoskin (Anua), well.ca+Yami (K-SECRET). Not marked ready_not_posted so it is not auto-retried."
     }
   ]
 }
