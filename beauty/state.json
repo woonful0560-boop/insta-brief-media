@@ -11,7 +11,8 @@
     "Winter Korean sunscreens in Olive Young US most-popular top 12 (SKIN1004, ROUND LAB UVLOCK, MEDIHEAL, GOODAL)",
     "Lip picks in Olive Young US daily makeup top 25 (LOSY KIM PDRN lip ampoule, rom&nd Juicy Lasting Tint, rom&nd Glasting Color Gloss, DINTO Blur-glowy)",
     "Olive Young Seoul shopping tips for foreign visitors (tax refund, tourist stores, sale months) — posted Dec 29 via Instagram directly",
-    "Retinoids in Olive Young US skincare top 50 (celimax Vita-A Retinal Shot Booster, COSRX Retinol 0.1 Cream, Anua Retinol 0.1 Caffeine Eye Cream, K-SECRET Seoul 1988 Retinal Liposome serum)"
+    "Retinoids in Olive Young US skincare top 50 (celimax Vita-A Retinal Shot Booster, COSRX Retinol 0.1 Cream, Anua Retinol 0.1 Caffeine Eye Cream, K-SECRET Seoul 1988 Retinal Liposome serum)",
+    "Toner pads in Olive Young US skincare top 30 (MEDIHEAL Toner Pad Duo #7, REJURAN Pore Tightening Toner Pad #25, SKINFOOD Carrot Carotene Calming Water Pad #28)"
   ],
   "posts": [
     {
@@ -132,6 +133,22 @@
       ],
       "commit": "eddf82f3a4fa3a9bf95c293347f71bf3d83a808d",
       "notes": "Carousel shareNow -> error within ~2 min: 'Instagram flagged this post as potential spam. Please edit the content and try again.' Deleted from Buffer per rule; not recreated; reel/story not posted. Second spam flag in a row (also Dec 29). Ranks from Olive Young US skincare best-sellers D01 'Trending' checked Dec 31; ingredients from Soko Glam+Ulta (celimax), Beauty Bay+Dermstore (COSRX), Ulta+Dodoskin (Anua), well.ca+Yami (K-SECRET). Not marked ready_not_posted so it is not auto-retried."
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Toner pads in Olive Young US skincare top 30",
+      "hook": "3 toner pads in Olive Young's top 30",
+      "status": "error_not_posted",
+      "post_ids": {
+        "carousel_deleted": "6b3853e457624d7ef710c359"
+      },
+      "products": [
+        "MEDIHEAL Toner Pad 100 + 100 Pads Duo Set (#7)",
+        "REJURAN Pore Tightening Toner Pad (#25)",
+        "SKINFOOD Carrot Carotene Calming Water Pad (#28)"
+      ],
+      "commit": "6d30512cc827d91c7547cf8501ca55ca7434fa2b",
+      "notes": "Carousel shareNow (created 01:33Z) -> error ~2 min: 'Instagram flagged this post as potential spam. Please edit the content and try again.' Deleted from Buffer per rule; not recreated; reel/story not posted. THIRD spam flag in a row (Dec 29, Dec 31, Jan 2). Earlier flagged posts later showed as sent via network, so check grid. Possible cause: rank numbers like #7/#25 parsed as hashtags in caption (seen in Dec 31 too) or account-level flag. Ranks/prices from Olive Young US skincare best-sellers D01 'Trending' checked Jan 1; ingredients REJURAN Sephora+Dodoskin, SKINFOOD Watsons SG+Sukoshi, MEDIHEAL types from mediheal.com. Abib Clear Touch Pad (#43) skipped: 5 types unclear. Not marked ready_not_posted so it is not auto-retried."
     }
   ]
 }
